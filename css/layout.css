@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Нейрокадастр Web 1.0 · css/layout.css
+   Контейнер, секционные отступы, сетки и небольшие layout-утилиты.
+   Mobile First: базовые правила рассчитаны на ширину от 320 px.
+   ========================================================================== */
+
+.container {
+  inline-size: 100%;
+  max-inline-size: calc(var(--container-max) + (2 * var(--container-inline)));
+  margin-inline: auto;
+  padding-inline: var(--container-inline);
+}
+
+.section {
+  padding-block: var(--section-space);
+}
+
+.section--subtle {
+  background-color: var(--color-bg-subtle);
+}
+
+.section__header {
+  max-inline-size: 60ch;
+  margin-block-end: var(--space-8);
+}
+
+.section__intro {
+  max-inline-size: 60ch;
+  margin-block-end: var(--space-8);
+  color: var(--color-text-secondary);
+}
+
+.section__header .section__intro {
+  margin-block-end: 0;
+}
+
+/* Общая сетка: 4 колонки на мобильных; 8 и 12 — в responsive.css. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  gap: var(--space-card-gap);
+  align-items: stretch;
+}
+
+/* Одноколоночные исходные раскладки; расширение — в responsive.css. */
+.grid--services,
+.grid--advantages,
+.grid--trust,
+.grid--contacts,
+.grid--footer,
+.form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-card-gap);
+}
+
+/* Основные крупные раскладки: 1 колонка, две — с 1024 px. */
+.hero-layout,
+.specialist-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-card-gap);
+  align-items: start;
+}
+
+.form-grid__full {
+  grid-column: 1 / -1;
+}
+
+/* Композиционные утилиты. */
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.stack--tight {
+  gap: var(--space-2);
+}
+
+.stack--loose {
+  gap: var(--space-6);
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cluster--between {
+  justify-content: space-between;
+}
+
+.flow > * + * {
+  margin-block-start: var(--space-4);
+}

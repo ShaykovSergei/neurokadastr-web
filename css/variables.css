@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Нейрокадастр Web 1.0 · css/variables.css
+   Только объявление дизайн-токенов. Подключается первым.
+   Источник значений: docs/DESIGN_SYSTEM.md, разделы 6–7, 8, 9, 10 и 19.
+   ========================================================================== */
+
+:root {
+  /* Базовые фирменные цвета — DR-03. Отделены от семантических цветов. */
+  --color-brand-blue: #0085F5;
+  --color-brand-green: #4AC653;
+  --color-brand-green-deep: #008D20;
+  --color-white: #FFFFFF;
+
+  /* Действия и состояния. */
+  --color-action-primary: #0068D6;
+  --color-action-primary-hover: #0057B8;
+  --color-action-primary-active: #004A9C;
+  --color-action-disabled-bg: #E4EBF2;
+  --color-action-disabled-text: #5B6C7C;
+
+  /* Текст. */
+  --color-text-primary: #102331;
+  --color-text-secondary: #475467;
+  --color-text-muted: #5D6B7A;
+
+  /* Фоновые поверхности и границы. */
+  --color-bg-page: #F5F8FB;
+  --color-bg-subtle: #EAF2FA;
+  --color-bg-card: var(--color-white);
+  --color-bg-selected: #EAF5FF;
+  --color-border-subtle: #D7E1EA;
+  --color-border-control: #7B8FA3;
+
+  /* Семантика статусов. */
+  --color-success: #0B6B3A;
+  --color-success-bg: #EAF7EE;
+  --color-success-border: #3A8E5A;
+  --color-warning: #7A4B00;
+  --color-warning-bg: #FFF4D6;
+  --color-warning-border: #B7791F;
+  --color-error: #B42318;
+  --color-error-bg: #FDECEA;
+  --color-error-border: #D92D20;
+  --color-info: #0057B8;
+  --color-info-bg: #EAF5FF;
+
+  /* Ссылки, фокус и производные светлые поверхности. */
+  --color-link: #0057B8;
+  --color-link-hover: #004A9C;
+  --color-link-active: #003E82;
+  --color-focus-ring: #0057B8;
+  --color-blue-100: #D6ECFF;
+  --color-green-100: #D4EFDC;
+
+  /* Семейства: локальные WOFF2 объявляются в base.css, ниже — системный fallback. */
+  --font-heading: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-body: "Golos Text", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Типографическая шкала DR-04 / ПТП. */
+  --font-size-h1: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+  --font-size-h2: clamp(1.625rem, 1.25rem + 1.8vw, 2.5rem);
+  --font-size-h3: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+  --font-size-lead: clamp(1.0625rem, 0.95rem + 0.45vw, 1.25rem);
+  --font-size-body: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  --font-size-secondary: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
+  --font-size-caption: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+  --font-size-button: 1rem;
+  --font-size-field: 1rem;
+  --font-size-price: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  --font-size-error: 0.875rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-h1: 1.08;
+  --line-height-h2: 1.15;
+  --line-height-h3: 1.25;
+  --line-height-lead: 1.55;
+  --line-height-body: 1.65;
+  --line-height-secondary: 1.5;
+  --line-height-caption: 1.4;
+  --line-height-button: 1.25;
+  --line-height-field: 1.4;
+  --line-height-price: 1.15;
+  --line-height-error: 1.45;
+
+  /* Межбуквенные интервалы из §8.2; имена введены настоящей реализацией. */
+  --letter-spacing-h1: -0.02em;
+  --letter-spacing-h2: -0.015em;
+  --letter-spacing-h3: -0.005em;
+
+  /* Шкала отступов кратна 4 px; значение — число шагов, не номер токена. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Радиусы. */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Границы и видимый фокус. */
+  --border-width-base: 1px;
+  --border-width-selected: 2px;
+  --focus-outline-width: 3px;
+  --focus-outline-offset: 2px;
+
+  /* Мягкие тени без цветного свечения. */
+  --shadow-sm: 0 1px 2px rgba(16, 35, 49, 0.06);
+  --shadow-md: 0 8px 24px rgba(16, 35, 49, 0.08);
+  --shadow-lg: 0 20px 48px rgba(16, 35, 49, 0.12);
+
+  /* Размеры контейнеров и адаптивные значения (меняются в responsive.css). */
+  --container-max: 1200px;
+  --container-inline: 16px;
+  --header-height: 64px;
+  --section-space: 56px;
+  --space-card-gap: 16px;
+  --space-card-padding: 20px;
+
+  /* Производный токен числа колонок DS §10.1: 4 / 8 / 12. */
+  --grid-columns: 4;
+
+  /* Контрольные точки приведены как константы; в @media — буквальные значения. */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+
+  /* Длительности и единая кривая умеренных переходов. */
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 250ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Уровни наложения от базового потока до skip-link. */
+  --z-base: 0;
+  --z-header: 100;
+  --z-menu: 200;
+  --z-back-to-top: 300;
+  --z-notification: 400;
+  --z-skip-link: 500;
+
+  /* Служебные размеры. */
+  --control-height: 48px;
+  --icon-size: 24px;
+  --icon-size-advantage: 32px;
+  --back-to-top-size: 48px;
+}

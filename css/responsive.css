@@ -1,0 +1,117 @@
+/* ==========================================================================
+   Нейрокадастр Web 1.0 · css/responsive.css
+   Mobile First. Подключается последним после components.css.
+   Значения контрольных точек и параметров адаптации — DR-08 / §10 DS.
+   ========================================================================== */
+
+@media (min-width: 480px) {
+  :root {
+    --container-inline: 24px;
+  }
+
+  .site-header__logo {
+    inline-size: 200px;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --grid-columns: 8;
+    --section-space: 80px;
+    --space-card-gap: 24px;
+    --space-card-padding: 24px;
+  }
+
+  .grid--services,
+  .grid--advantages,
+  .grid--trust,
+  .grid--footer,
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .form-actions .btn {
+    inline-size: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --grid-columns: 12;
+    --container-inline: 32px;
+    --header-height: 72px;
+    --section-space: 96px;
+    --icon-size-advantage: 48px;
+  }
+
+  .hero-layout {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    align-items: center;
+  }
+
+  .specialist-layout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: center;
+  }
+
+  .grid--services {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid--advantages {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .grid--contacts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid--footer {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .service-panel__sections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-header__logo {
+    inline-size: 240px;
+  }
+
+  .site-nav {
+    display: block;
+  }
+
+  .site-header__cta {
+    display: inline-flex;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}

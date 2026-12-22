@@ -1,0 +1,1184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>UI Kit дизайн-системы · Нейрокадастр Web 1.0</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/ui-kit.css">
+</head>
+<body class="kit-page" id="kit-top">
+  <a class="skip-link" href="#kit-main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="#kit-top" aria-label="Нейрокадастр — в начало демонстрационной страницы">
+        <img class="site-header__logo" src="assets/logo/LC-02-color-light.svg" width="884" height="148" alt="Нейрокадастр">
+      </a>
+      <nav class="site-nav" aria-label="Основные группы разделов UI Kit">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#kit-brand" data-kit-group-link="brand" aria-current="location">Стиль</a></li>
+<li><a class="site-nav__link" href="#kit-colors" data-kit-group-link="tokens">Токены</a></li>
+<li><a class="site-nav__link" href="#kit-buttons" data-kit-group-link="components">Компоненты</a></li>
+<li><a class="site-nav__link" href="#kit-graphics" data-kit-group-link="graphics">Графика</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--primary site-header__cta" href="#kit-toc">Содержание</a>
+        <button class="btn btn--icon menu-toggle" id="kit-menu-toggle" type="button" aria-label="Открыть содержание" aria-controls="kit-mobile-nav" aria-expanded="false"><span class="icon icon--ui-menu" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="kit-mobile-nav" aria-label="Содержание UI Kit — мобильное меню" hidden>
+    <div class="container">
+      <p class="kit-mobile-nav__lead">Разделы UI Kit</p>
+      <ul class="mobile-nav__list">
+            <li><a class="mobile-nav__link" href="#kit-brand" data-kit-toc-link aria-current="location"><span class="kit-number" aria-hidden="true">01</span><span>Фирменный стиль</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-colors" data-kit-toc-link><span class="kit-number" aria-hidden="true">02</span><span>Цветовая система</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-type" data-kit-toc-link><span class="kit-number" aria-hidden="true">03</span><span>Типографика</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-grid" data-kit-toc-link><span class="kit-number" aria-hidden="true">04</span><span>Сетки и композиция</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-buttons" data-kit-toc-link><span class="kit-number" aria-hidden="true">05</span><span>Кнопки</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-services" data-kit-toc-link><span class="kit-number" aria-hidden="true">06</span><span>Карточки услуг</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-cards" data-kit-toc-link><span class="kit-number" aria-hidden="true">07</span><span>Другие карточки</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-form" data-kit-toc-link><span class="kit-number" aria-hidden="true">08</span><span>Поля и формы</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-notices" data-kit-toc-link><span class="kit-number" aria-hidden="true">09</span><span>Уведомления</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-faq" data-kit-toc-link><span class="kit-number" aria-hidden="true">10</span><span>FAQ и раскрытие</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-draft" data-kit-toc-link><span class="kit-number" aria-hidden="true">11</span><span>Черновик заявки</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-navigation" data-kit-toc-link><span class="kit-number" aria-hidden="true">12</span><span>Навигация</span></a></li>
+            <li><a class="mobile-nav__link" href="#kit-graphics" data-kit-toc-link><span class="kit-number" aria-hidden="true">13</span><span>Графические ресурсы</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="site-main" id="kit-main" tabindex="-1">
+    <noscript>
+      <div class="container kit-noscript">
+        <div class="notice notice--warning">
+          <span class="icon icon--status-warning" aria-hidden="true"></span>
+          <div class="notice__content">
+            <p class="notice__title">JavaScript отключён</p>
+            <p class="notice__body">Статическое содержимое, стили, изображения и нативные раскрывающиеся строки доступны. Мобильное меню, демонстрационные переключатели и копирование требуют JavaScript; форма ничего не отправляет.</p>
+          </div>
+        </div>
+      </div>
+    </noscript>
+
+    <section class="section kit-intro" aria-labelledby="kit-title">
+      <div class="container kit-intro__layout">
+        <div class="stack stack--loose">
+          <p class="eyebrow">Вспомогательная демонстрационная страница · не коммерческий лендинг</p>
+          <h1 id="kit-title" tabindex="-1">UI Kit дизайн-системы «Нейрокадастр»</h1>
+          <p class="lead">Интерактивный справочник по токенам, типографике, сеткам, компонентам и графическим ресурсам. Рабочий эталон для будущей вёрстки; не часть пользовательского сценария сайта.</p>
+          <div class="cluster kit-intro__chips">
+            <span class="badge">UI Kit · итерация 4.7</span>
+            <span class="badge">robots: noindex, nofollow</span>
+            <span class="badge">только локальные ресурсы</span>
+          </div>
+          <div class="cluster">
+            <a class="btn btn--primary" href="#kit-toc">Открыть содержание</a>
+            <a class="btn btn--secondary" href="#kit-buttons">Смотреть компоненты</a>
+          </div>
+          <p class="text-secondary">Демонстрационные данные обезличены. Числовые цены, реальные заявки, контакты и сведения о специалисте не используются. Страница не входит в коммерческую навигацию и sitemap.</p>
+        </div>
+        <div class="card kit-intro__brand">
+          <picture class="kit-intro__logo">
+            <source media="(max-width: 479px)" srcset="assets/logo/neurokadastr-mark-compact.svg" type="image/svg+xml">
+            <img src="assets/logo/LC-03-color-light.svg" width="988" height="208" alt="Нейрокадастр. Интеллект на службе кадастра">
+          </picture>
+          <p class="kit-intro__params">LC-03 · цветной для светлого фона<br>На узком экране — утверждённый компактный знак</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container kit-layout" id="kit-toc">
+      <aside class="kit-toc" aria-labelledby="kit-toc-title">
+        <p class="kit-toc__title" id="kit-toc-title">Содержание</p>
+        <nav aria-label="Разделы UI Kit">
+          <ol class="kit-toc__list">
+            <li><a class="kit-toc__link" href="#kit-brand" data-kit-toc-link aria-current="location"><span class="kit-number" aria-hidden="true">01</span><span>Фирменный стиль</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-colors" data-kit-toc-link><span class="kit-number" aria-hidden="true">02</span><span>Цветовая система</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-type" data-kit-toc-link><span class="kit-number" aria-hidden="true">03</span><span>Типографика</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-grid" data-kit-toc-link><span class="kit-number" aria-hidden="true">04</span><span>Сетки и композиция</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-buttons" data-kit-toc-link><span class="kit-number" aria-hidden="true">05</span><span>Кнопки</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-services" data-kit-toc-link><span class="kit-number" aria-hidden="true">06</span><span>Карточки услуг</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-cards" data-kit-toc-link><span class="kit-number" aria-hidden="true">07</span><span>Другие карточки</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-form" data-kit-toc-link><span class="kit-number" aria-hidden="true">08</span><span>Поля и формы</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-notices" data-kit-toc-link><span class="kit-number" aria-hidden="true">09</span><span>Уведомления</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-faq" data-kit-toc-link><span class="kit-number" aria-hidden="true">10</span><span>FAQ и раскрытие</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-draft" data-kit-toc-link><span class="kit-number" aria-hidden="true">11</span><span>Черновик заявки</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-navigation" data-kit-toc-link><span class="kit-number" aria-hidden="true">12</span><span>Навигация</span></a></li>
+            <li><a class="kit-toc__link" href="#kit-graphics" data-kit-toc-link><span class="kit-number" aria-hidden="true">13</span><span>Графические ресурсы</span></a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="kit-sections">
+
+      <section class="kit-section" id="kit-brand" data-kit-group="brand" aria-labelledby="kit-brand-title">
+        <header class="section__header">
+          <p class="eyebrow">01 · Фирменный стиль</p>
+          <h2 id="kit-brand-title">Фирменный стиль</h2>
+          <p class="section__intro">Утверждённые варианты знака, три текстовые композиции, favicon и минимальные размеры. Графические файлы не изменяются и используются только в утверждённой окраске и на предусмотренных фонах.</p>
+        </header>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Графический знак: шесть утверждённых SVG-версий</h3>
+          <p class="text-secondary">Использованы исходные векторные знаки В2. Цветной — на светлом фоне; для тёмного предусмотрен отдельный цветной файл, а не инверсия. Монохромные версии — одноцветные.</p>
+          <div class="kit-logo-grid">
+            <figure class="kit-logo-tile">
+              <div class="kit-logo-tile__stage"><img class="kit-logo-tile__img kit-logo-tile__img--mark kit-logo-tile__img--mark-min" src="assets/logo/neurokadastr-mark.svg" width="512" height="512" alt="Знак Нейрокадастр — Основной знак. Цветной · светлый фон"></div>
+              <figcaption><span class="kit-logo-tile__name">Основной знак</span><span class="kit-logo-tile__caption"><span class="kit-code">neurokadastr-mark.svg</span><br>Цветной · светлый фон</span></figcaption>
+            </figure>
+            <figure class="kit-logo-tile">
+              <div class="kit-logo-tile__stage kit-logo-tile__stage--dark"><img class="kit-logo-tile__img kit-logo-tile__img--mark kit-logo-tile__img--mark-min" src="assets/logo/neurokadastr-mark-dark-bg.svg" width="512" height="512" alt="Знак Нейрокадастр — Знак для тёмного фона. Цветной · фон #102331"></div>
+              <figcaption><span class="kit-logo-tile__name">Знак для тёмного фона</span><span class="kit-logo-tile__caption"><span class="kit-code">neurokadastr-mark-dark-bg.svg</span><br>Цветной · фон #102331</span></figcaption>
+            </figure>
+            <figure class="kit-logo-tile">
+              <div class="kit-logo-tile__stage"><img class="kit-logo-tile__img kit-logo-tile__img--mark" src="assets/logo/neurokadastr-mark-compact.svg" width="512" height="512" alt="Знак Нейрокадастр — Компактная монограмма. Двухцветная · светлый фон"></div>
+              <figcaption><span class="kit-logo-tile__name">Компактная монограмма</span><span class="kit-logo-tile__caption"><span class="kit-code">neurokadastr-mark-compact.svg</span><br>Двухцветная · светлый фон</span></figcaption>
+            </figure>
+            <figure class="kit-logo-tile">
+              <div class="kit-logo-tile__stage"><img class="kit-logo-tile__img kit-logo-tile__img--mark" src="assets/logo/neurokadastr-mark-mini.svg" width="512" height="512" alt="Знак Нейрокадастр — Синяя мини. Одноцветная · 16–24 px"></div>
+              <figcaption><span class="kit-logo-tile__name">Синяя мини</span><span class="kit-logo-tile__caption"><span class="kit-code">neurokadastr-mark-mini.svg</span><br>Одноцветная · 16–24 px</span></figcaption>
+            </figure>
+            <figure class="kit-logo-tile">
+              <div class="kit-logo-tile__stage"><img class="kit-logo-tile__img kit-logo-tile__img--mark kit-logo-tile__img--mark-min" src="assets/logo/neurokadastr-mark-mono-dark.svg" width="512" height="512" alt="Знак Нейрокадастр — Тёмный монохром. #102331 · светлый фон"></div>
+              <figcaption><span class="kit-logo-tile__name">Тёмный монохром</span><span class="kit-logo-tile__caption"><span class="kit-code">neurokadastr-mark-mono-dark.svg</span><br>#102331 · светлый фон</span></figcaption>
+            </figure>
+            <figure class="kit-logo-tile">
+              <div class="kit-logo-tile__stage kit-logo-tile__stage--dark"><img class="kit-logo-tile__img kit-logo-tile__img--mark kit-logo-tile__img--mark-min" src="assets/logo/neurokadastr-mark-mono-light.svg" width="512" height="512" alt="Знак Нейрокадастр — Светлый монохром. #FFFFFF · тёмный фон"></div>
+              <figcaption><span class="kit-logo-tile__name">Светлый монохром</span><span class="kit-logo-tile__caption"><span class="kit-code">neurokadastr-mark-mono-light.svg</span><br>#FFFFFF · тёмный фон</span></figcaption>
+            </figure>
+          </div>
+          <p class="text-caption">Также сохранены растровые экспорты PNG: основной знак 512 / 1024 px; compact и mini — 128 / 256 / 512 px; тёмный фон и монохром — 512 px. Все 17 файлов логотипа утверждены и не изменяются.</p>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Три текстовые композиции и все цветовые варианты</h3>
+          <p class="text-secondary">Каждая композиция показана в минимальной разрешённой ширине: LC-01 — 240 px, LC-02 — 160 px, LC-03 — 360 px. На очень узком экране образец LC-03 прокручивается внутри своей рамки, не уменьшаясь ниже минимума.</p>
+          <div class="kit-lc-group">
+            <div class="kit-lc-group__head">
+              <h3 class="kit-subtitle kit-lc-group__title">LC-01 · Основная вертикальная</h3>
+              <p class="text-secondary">Минимальная ширина — 240 px · знак над названием</p>
+            </div>
+            <div class="kit-lc-variants">
+              <figure class="kit-lc-item kit-lc-item--01">
+                <div class="kit-lc-stage"><img src="assets/logo/LC-01-color-light.svg" width="748" height="336" alt="LC-01 · Основная вертикальная. цветной · светлый фон."></div>
+                <figcaption class="kit-lc-caption">LC-01-CL · цветной · светлый фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--01">
+                <div class="kit-lc-stage kit-lc-stage--dark"><img src="assets/logo/LC-01-color-dark.svg" width="748" height="336" alt="LC-01 · Основная вертикальная. цветной · тёмный фон."></div>
+                <figcaption class="kit-lc-caption">LC-01-CD · цветной · тёмный фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--01">
+                <div class="kit-lc-stage"><img src="assets/logo/LC-01-mono-dark.svg" width="748" height="336" alt="LC-01 · Основная вертикальная. тёмный монохром · светлый фон."></div>
+                <figcaption class="kit-lc-caption">LC-01-MD · тёмный монохром · светлый фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--01">
+                <div class="kit-lc-stage kit-lc-stage--dark"><img src="assets/logo/LC-01-mono-light.svg" width="748" height="336" alt="LC-01 · Основная вертикальная. светлый монохром · тёмный фон."></div>
+                <figcaption class="kit-lc-caption">LC-01-ML · светлый монохром · тёмный фон</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="kit-lc-group">
+            <div class="kit-lc-group__head">
+              <h3 class="kit-subtitle kit-lc-group__title">LC-02 · Горизонтальная</h3>
+              <p class="text-secondary">Минимальная ширина — 160 px · знак слева, название справа</p>
+            </div>
+            <div class="kit-lc-variants">
+              <figure class="kit-lc-item kit-lc-item--02">
+                <div class="kit-lc-stage"><img src="assets/logo/LC-02-color-light.svg" width="884" height="148" alt="LC-02 · Горизонтальная. цветной · светлый фон."></div>
+                <figcaption class="kit-lc-caption">LC-02-CL · цветной · светлый фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--02">
+                <div class="kit-lc-stage kit-lc-stage--dark"><img src="assets/logo/LC-02-color-dark.svg" width="884" height="148" alt="LC-02 · Горизонтальная. цветной · тёмный фон."></div>
+                <figcaption class="kit-lc-caption">LC-02-CD · цветной · тёмный фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--02">
+                <div class="kit-lc-stage"><img src="assets/logo/LC-02-mono-dark.svg" width="884" height="148" alt="LC-02 · Горизонтальная. тёмный монохром · светлый фон."></div>
+                <figcaption class="kit-lc-caption">LC-02-MD · тёмный монохром · светлый фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--02">
+                <div class="kit-lc-stage kit-lc-stage--dark"><img src="assets/logo/LC-02-mono-light.svg" width="884" height="148" alt="LC-02 · Горизонтальная. светлый монохром · тёмный фон."></div>
+                <figcaption class="kit-lc-caption">LC-02-ML · светлый монохром · тёмный фон</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="kit-lc-group">
+            <div class="kit-lc-group__head">
+              <h3 class="kit-subtitle kit-lc-group__title">LC-03 · Со слоганом</h3>
+              <p class="text-secondary">Минимальная ширина — 360 px · название и официальный слоган</p>
+            </div>
+            <div class="kit-lc-variants">
+              <figure class="kit-lc-item kit-lc-item--03">
+                <div class="kit-lc-stage" tabindex="0" role="group" aria-label="Образец LC-03; на узком экране прокручивается по горизонтали"><img src="assets/logo/LC-03-color-light.svg" width="988" height="208" alt="LC-03 · Со слоганом. цветной · светлый фон."></div>
+                <figcaption class="kit-lc-caption">LC-03-CL · цветной · светлый фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--03">
+                <div class="kit-lc-stage kit-lc-stage--dark" tabindex="0" role="group" aria-label="Образец LC-03; на узком экране прокручивается по горизонтали"><img src="assets/logo/LC-03-color-dark.svg" width="988" height="208" alt="LC-03 · Со слоганом. цветной · тёмный фон."></div>
+                <figcaption class="kit-lc-caption">LC-03-CD · цветной · тёмный фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--03">
+                <div class="kit-lc-stage" tabindex="0" role="group" aria-label="Образец LC-03; на узком экране прокручивается по горизонтали"><img src="assets/logo/LC-03-mono-dark.svg" width="988" height="208" alt="LC-03 · Со слоганом. тёмный монохром · светлый фон."></div>
+                <figcaption class="kit-lc-caption">LC-03-MD · тёмный монохром · светлый фон</figcaption>
+              </figure>
+              <figure class="kit-lc-item kit-lc-item--03">
+                <div class="kit-lc-stage kit-lc-stage--dark" tabindex="0" role="group" aria-label="Образец LC-03; на узком экране прокручивается по горизонтали"><img src="assets/logo/LC-03-mono-light.svg" width="988" height="208" alt="LC-03 · Со слоганом. светлый монохром · тёмный фон."></div>
+                <figcaption class="kit-lc-caption">LC-03-ML · светлый монохром · тёмный фон</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Favicon</h3>
+          <p class="text-secondary">Комплект из SVG, трёхкадрового ICO, PNG 16 / 32 / 48 px и Apple touch icon 180 px. Для малых размеров используется синяя мини, а не полный знак.</p>
+          <div class="kit-favicon-grid">
+            <figure class="kit-favicon">
+              <img src="favicon.svg" width="48" height="48" alt="Favicon SVG, синяя мини-монограмма">
+              <figcaption class="text-caption"><span class="kit-code">favicon.svg</span><br>SVG · 512 × 512</figcaption>
+            </figure>
+            <figure class="kit-favicon">
+              <img src="favicon.ico" width="48" height="48" alt="Многокадровый favicon ICO">
+              <figcaption class="text-caption"><span class="kit-code">favicon.ico</span><br>ICO · 16 / 32 / 48</figcaption>
+            </figure>
+            <figure class="kit-favicon">
+              <img src="favicon-16.png" width="16" height="16" alt="Favicon 16 × 16">
+              <figcaption class="text-caption"><span class="kit-code">favicon-16.png</span><br>PNG · 16 × 16</figcaption>
+            </figure>
+            <figure class="kit-favicon">
+              <img src="favicon-32.png" width="32" height="32" alt="Favicon 32 × 32">
+              <figcaption class="text-caption"><span class="kit-code">favicon-32.png</span><br>PNG · 32 × 32</figcaption>
+            </figure>
+            <figure class="kit-favicon">
+              <img src="favicon-48.png" width="48" height="48" alt="Favicon 48 × 48">
+              <figcaption class="text-caption"><span class="kit-code">favicon-48.png</span><br>PNG · 48 × 48</figcaption>
+            </figure>
+            <figure class="kit-favicon">
+              <img src="apple-touch-icon.png" width="180" height="180" alt="Apple touch icon 180 × 180">
+              <figcaption class="text-caption"><span class="kit-code">apple-touch-icon.png</span><br>PNG · 180 × 180</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="notice notice--info kit-min-rules">
+          <span class="icon icon--status-info" aria-hidden="true"></span>
+          <div class="notice__content">
+            <p class="notice__title">Правила минимальных размеров</p>
+            <ul class="kit-list">
+              <li>Самостоятельный знак: основной, тёмный и оба монохромных — не менее <strong>128 px</strong>; двухцветный компактный — от <strong>32 px</strong>; синяя мини — от <strong>16 px</strong>.</li>
+              <li>Текстовые композиции: LC-01 — <strong>240 px</strong>, LC-02 — <strong>160 px</strong>, LC-03 — <strong>360 px</strong>.</li>
+              <li>LC-02 в этой шапке: 160 → 200 → 240 px на мобильном / планшете / десктопе. Если места меньше допустимого минимума, используется компактный знак, а не уменьшенная LC-02.</li>
+              <li>Охранное поле — не менее 24 px при ширине знака 512 px с пропорциональным пересчётом. Не перекрашивать, не растягивать, не добавлять тени и обводки.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-colors" data-kit-group="tokens" aria-labelledby="kit-colors-title">
+        <header class="section__header">
+          <p class="eyebrow">02 · Цветовая система</p>
+          <h2 id="kit-colors-title">Цветовая система</h2>
+          <p class="section__intro">35 цветовых custom properties: фирменные, семантические и производные. У карточек указаны имя переменной и фактическое значение из CSSOM.</p>
+        </header>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Фирменные цвета</h3>
+          <p class="text-secondary">Базовые цвета DR-03 создают идентичность и подчиняются ограничениям применения: не для обычного текста на белом и не для белого текста на них.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-brand-blue">
+              <span class="kit-swatch__sample kit-swatch__sample--brand-blue" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-brand-blue</span><span class="kit-swatch__value">#0085F5</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-brand-green">
+              <span class="kit-swatch__sample kit-swatch__sample--brand-green" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-brand-green</span><span class="kit-swatch__value">#4AC653</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-brand-green-deep">
+              <span class="kit-swatch__sample kit-swatch__sample--brand-green-deep" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-brand-green-deep</span><span class="kit-swatch__value">#008D20</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-white">
+              <span class="kit-swatch__sample kit-swatch__sample--white" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-white</span><span class="kit-swatch__value">#FFFFFF</span></span>
+            </article>
+          </div>
+        </div>
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Действия и состояния</h3>
+          <p class="text-secondary">Основная кнопка, её hover / active, а также приглушённые токены недоступных действий.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-action-primary">
+              <span class="kit-swatch__sample kit-swatch__sample--action-primary" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-action-primary</span><span class="kit-swatch__value">#0068D6</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-action-primary-hover">
+              <span class="kit-swatch__sample kit-swatch__sample--action-primary-hover" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-action-primary-hover</span><span class="kit-swatch__value">#0057B8</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-action-primary-active">
+              <span class="kit-swatch__sample kit-swatch__sample--action-primary-active" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-action-primary-active</span><span class="kit-swatch__value">#004A9C</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-action-disabled-bg">
+              <span class="kit-swatch__sample kit-swatch__sample--action-disabled-bg" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-action-disabled-bg</span><span class="kit-swatch__value">#E4EBF2</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-action-disabled-text">
+              <span class="kit-swatch__sample kit-swatch__sample--action-disabled-text" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-action-disabled-text</span><span class="kit-swatch__value">#5B6C7C</span></span>
+            </article>
+          </div>
+        </div>
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Текст</h3>
+          <p class="text-secondary">Заголовки, основной, вторичный и вспомогательный текст.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-text-primary">
+              <span class="kit-swatch__sample kit-swatch__sample--text-primary" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-text-primary</span><span class="kit-swatch__value">#102331</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-text-secondary">
+              <span class="kit-swatch__sample kit-swatch__sample--text-secondary" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-text-secondary</span><span class="kit-swatch__value">#475467</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-text-muted">
+              <span class="kit-swatch__sample kit-swatch__sample--text-muted" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-text-muted</span><span class="kit-swatch__value">#5D6B7A</span></span>
+            </article>
+          </div>
+        </div>
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Поверхности</h3>
+          <p class="text-secondary">Фон страницы, чередующихся секций, карточек и выбранных элементов.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-bg-page">
+              <span class="kit-swatch__sample kit-swatch__sample--bg-page" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-bg-page</span><span class="kit-swatch__value">#F5F8FB</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-bg-subtle">
+              <span class="kit-swatch__sample kit-swatch__sample--bg-subtle" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-bg-subtle</span><span class="kit-swatch__value">#EAF2FA</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-bg-card">
+              <span class="kit-swatch__sample kit-swatch__sample--bg-card" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-bg-card</span><span class="kit-swatch__value">#FFFFFF</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-bg-selected">
+              <span class="kit-swatch__sample kit-swatch__sample--bg-selected" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-bg-selected</span><span class="kit-swatch__value">#EAF5FF</span></span>
+            </article>
+          </div>
+        </div>
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Границы</h3>
+          <p class="text-secondary">Декоративный разделитель и контрастная граница элементов управления.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-border-subtle">
+              <span class="kit-swatch__sample kit-swatch__sample--border-subtle" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-border-subtle</span><span class="kit-swatch__value">#D7E1EA</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-border-control">
+              <span class="kit-swatch__sample kit-swatch__sample--border-control" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-border-control</span><span class="kit-swatch__value">#7B8FA3</span></span>
+            </article>
+          </div>
+        </div>
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Статусы: успех, предупреждение, ошибка, информация</h3>
+          <p class="text-secondary">Текст, фон и граница статусных блоков. Состояние всегда сопровождается текстом и иконкой.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-success">
+              <span class="kit-swatch__sample kit-swatch__sample--success" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-success</span><span class="kit-swatch__value">#0B6B3A</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-success-bg">
+              <span class="kit-swatch__sample kit-swatch__sample--success-bg" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-success-bg</span><span class="kit-swatch__value">#EAF7EE</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-success-border">
+              <span class="kit-swatch__sample kit-swatch__sample--success-border" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-success-border</span><span class="kit-swatch__value">#3A8E5A</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-warning">
+              <span class="kit-swatch__sample kit-swatch__sample--warning" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-warning</span><span class="kit-swatch__value">#7A4B00</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-warning-bg">
+              <span class="kit-swatch__sample kit-swatch__sample--warning-bg" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-warning-bg</span><span class="kit-swatch__value">#FFF4D6</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-warning-border">
+              <span class="kit-swatch__sample kit-swatch__sample--warning-border" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-warning-border</span><span class="kit-swatch__value">#B7791F</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-error">
+              <span class="kit-swatch__sample kit-swatch__sample--error" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-error</span><span class="kit-swatch__value">#B42318</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-error-bg">
+              <span class="kit-swatch__sample kit-swatch__sample--error-bg" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-error-bg</span><span class="kit-swatch__value">#FDECEA</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-error-border">
+              <span class="kit-swatch__sample kit-swatch__sample--error-border" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-error-border</span><span class="kit-swatch__value">#D92D20</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-info">
+              <span class="kit-swatch__sample kit-swatch__sample--info" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-info</span><span class="kit-swatch__value">#0057B8</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-info-bg">
+              <span class="kit-swatch__sample kit-swatch__sample--info-bg" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-info-bg</span><span class="kit-swatch__value">#EAF5FF</span></span>
+            </article>
+          </div>
+        </div>
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Ссылки, фокус и производные</h3>
+          <p class="text-secondary">Текст ссылок, состояния наведения и нажатия, кольцо фокуса и светлые вспомогательные поверхности.</p>
+          <div class="kit-swatch-grid">
+            <article class="card kit-swatch" data-kit-token="--color-link">
+              <span class="kit-swatch__sample kit-swatch__sample--link" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-link</span><span class="kit-swatch__value">#0057B8</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-link-hover">
+              <span class="kit-swatch__sample kit-swatch__sample--link-hover" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-link-hover</span><span class="kit-swatch__value">#004A9C</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-link-active">
+              <span class="kit-swatch__sample kit-swatch__sample--link-active" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-link-active</span><span class="kit-swatch__value">#003E82</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-focus-ring">
+              <span class="kit-swatch__sample kit-swatch__sample--focus-ring" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-focus-ring</span><span class="kit-swatch__value">#0057B8</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-blue-100">
+              <span class="kit-swatch__sample kit-swatch__sample--blue-100" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-blue-100</span><span class="kit-swatch__value">#D6ECFF</span></span>
+            </article>
+            <article class="card kit-swatch" data-kit-token="--color-green-100">
+              <span class="kit-swatch__sample kit-swatch__sample--green-100" aria-hidden="true"></span>
+              <span class="kit-swatch__body"><span class="kit-swatch__name">--color-green-100</span><span class="kit-swatch__value">#D4EFDC</span></span>
+            </article>
+          </div>
+        </div>
+
+        <div class="notice notice--warning kit-color-note">
+          <span class="icon icon--status-warning" aria-hidden="true"></span>
+          <div class="notice__content">
+            <p class="notice__title">Ограничения палитры</p>
+            <p class="notice__body">Фирменный синий <code>#0085F5</code> и зелёные <code>#4AC653</code>, <code>#008D20</code> не применяются для обычного текста на белом или в качестве фона с белым текстом. Для основной кнопки используется <code>#0068D6</code>, для текста успеха — <code>#0B6B3A</code>, для фокуса — 3 px <code>#0057B8</code> с отступом 2 px. Цвет не является единственным носителем смысла.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-type" data-kit-group="tokens" aria-labelledby="kit-type-title">
+        <header class="section__header">
+          <p class="eyebrow">03 · Типографика</p>
+          <h2 id="kit-type-title">Типографика</h2>
+          <p class="section__intro">Реальные локальные Manrope и Golos Text. Единственный H1 находится в начале страницы; ниже показаны остальные роли, ссылки, кнопки, поле, стоимость и числовые элементы.</p>
+        </header>
+
+        <div class="kit-type-layout">
+          <div class="card kit-type-sample">
+            <div class="kit-type-item">
+              <span class="kit-type-label">H2 · Manrope 700 · 26–40 px · 1.15 · −0.015em</span>
+              <h2>Понятная последовательность работ</h2>
+            </div>
+            <div class="kit-type-item">
+              <span class="kit-type-label">H3 · Manrope 600 · 20–24 px · 1.25 · −0.005em</span>
+              <h3>Межевые планы, технические планы и акты обследования</h3>
+            </div>
+            <div class="kit-type-item">
+              <span class="kit-type-label">Lead · Golos Text 400 · 17–20 px · 1.55</span>
+              <p class="lead">Вводный текст помогает быстро понять предложение и перейти к главному действию.</p>
+            </div>
+            <div class="kit-type-item">
+              <span class="kit-type-label">Body · Golos Text 400 · 16–18 px · 1.65</span>
+              <p>Основной русскоязычный абзац демонстрирует читаемость длинной строки. Числовая строка: 1 234 567,89 · 09:00–18:00. Это технический образец, а не стоимость услуги.</p>
+              <p class="prose text-secondary">Вторичный абзац с классом <code class="kit-code">.prose</code> ограничен шириной до 65 символов. Длинное слово для проверки переноса: высококвалифицированный.</p>
+            </div>
+            <div class="kit-type-item">
+              <span class="kit-type-label">Secondary · 14–15 px · 1.50 · Caption · 12–13 px · 1.40</span>
+              <p class="text-secondary">Пояснение и подсказка. <span class="text-caption">Короткая подпись · Golos Text 500–600.</span></p>
+            </div>
+            <div class="kit-type-item">
+              <span class="kit-type-label">Ссылка, кнопка, поле и стоимость</span>
+              <div class="kit-type-link-row">
+                <a href="#kit-buttons">Текстовая ссылка с подчёркиванием</a>
+                <button class="btn btn--primary" type="button" data-kit-demo-action="Кнопка в разделе типографики">Кнопка Golos Text</button>
+              </div>
+              <div class="field">
+                <label class="field__label" for="kit-type-field">Поле ввода · Golos Text 16 px · 400</label>
+                <input class="field__control" id="kit-type-field" type="text" placeholder="Подсказка о формате">
+              </div>
+              <p class="kit-type-price-line"><span class="price">123 456,78 ₽</span><span class="text-caption">технический образец табличных цифр; не цена услуги</span></p>
+            </div>
+          </div>
+          <aside class="card kit-type-sample" aria-label="Шкала размеров шрифта">
+            <h3 class="kit-subtitle">Шкала и параметры</h3>
+            <p class="text-secondary">Manrope — H1–H3, цены и крупные числа. Golos Text — основной и вторичный текст, lead, кнопки, формы, навигация, подписи. Подключены вариативные WOFF2 с <code class="kit-code">font-display: swap</code>.</p>
+            <ul class="kit-type-scale">
+              <li><code>--font-size-h1</code><span>clamp(2rem, 1.5rem + 2.5vw, 3.5rem)</span></li>
+              <li><code>--font-size-h2</code><span>clamp(1.625rem, 1.25rem + 1.8vw, 2.5rem)</span></li>
+              <li><code>--font-size-h3</code><span>clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem)</span></li>
+              <li><code>--font-size-lead</code><span>clamp(1.0625rem, 0.95rem + 0.45vw, 1.25rem)</span></li>
+              <li><code>--font-size-body</code><span>clamp(1rem, 0.94rem + 0.25vw, 1.125rem)</span></li>
+              <li><code>--font-size-secondary</code><span>clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem)</span></li>
+              <li><code>--font-size-caption</code><span>clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem)</span></li>
+              <li><code>--font-size-button</code><span>1rem</span></li>
+              <li><code>--font-size-field</code><span>1rem</span></li>
+              <li><code>--font-size-price</code><span>clamp(1.5rem, 1.2rem + 1vw, 2rem)</span></li>
+              <li><code>--font-size-error</code><span>0.875rem</span></li>
+            </ul>
+            <p class="text-caption">Начертания: 400 / 500 / 600 / 700. Line-height: H1 1.08, H2 1.15, H3 1.25; lead 1.55; body 1.65; button 1.25; price 1.15; error 1.45.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-grid" data-kit-group="tokens" aria-labelledby="kit-grid-title">
+        <header class="section__header">
+          <p class="eyebrow">04 · Сетки и композиция</p>
+          <h2 id="kit-grid-title">Сетки и композиция</h2>
+          <p class="section__intro">Фактические параметры контейнеров, секционных отступов, сеток, радиусов и теней. Изменяйте ширину окна: образцы перестраиваются на 480, 768 и 1024 px.</p>
+        </header>
+
+        <div class="kit-spec-grid">
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--container-max</span></span><p class="kit-spec-card__value">1200 px</p><span class="kit-spec-card__label">Максимальная ширина контента контейнера</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--container-inline</span></span><p class="kit-spec-card__value">16 → 24 → 32 px</p><span class="kit-spec-card__label">Горизонтальные поля контейнера</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--section-space</span></span><p class="kit-spec-card__value">56 → 80 → 96 px</p><span class="kit-spec-card__label">Вертикальные интервалы секций</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--space-card-gap</span></span><p class="kit-spec-card__value">16 → 24 px</p><span class="kit-spec-card__label">Интервал между карточками</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--space-card-padding</span></span><p class="kit-spec-card__value">20 → 24 px</p><span class="kit-spec-card__label">Внутренние отступы карточек</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--grid-columns</span></span><p class="kit-spec-card__value">4 → 8 → 12</p><span class="kit-spec-card__label">Колонки базовой сетки</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--icon-size-advantage</span></span><p class="kit-spec-card__value">32 → 48 px</p><span class="kit-spec-card__label">Иконки преимуществ</span></div>
+            <div class="card kit-spec-card"><span class="kit-spec-card__label"><span class="kit-code">--header-height</span></span><p class="kit-spec-card__value">64 → 72 px</p><span class="kit-spec-card__label">Высота фиксированной шапки</span></div>
+        </div>
+
+        <div class="kit-grid-demos">
+          <div class="card kit-grid-demo">
+            <h3>Одна колонка · <span class="kit-code">.stack</span></h3>
+            <p class="text-secondary">Вертикальный поток без изменения числа колонок.</p>
+            <div class="stack stack--tight">
+              <div class="kit-grid-cell">1</div><div class="kit-grid-cell">2</div><div class="kit-grid-cell">3</div>
+            </div>
+          </div>
+          <div class="card kit-grid-demo">
+            <h3>Один → два · <span class="kit-code">.grid--trust</span></h3>
+            <p class="text-secondary">Одна колонка на мобильном, две с 768 px.</p>
+            <div class="grid grid--trust">
+              <div class="kit-grid-cell">1</div><div class="kit-grid-cell">2</div>
+            </div>
+          </div>
+          <div class="card kit-grid-demo">
+            <h3>Один → два → три · <span class="kit-code">.grid--services</span></h3>
+            <p class="text-secondary">Услуги: 1 → 2 с 768 px → 3 с 1024 px.</p>
+            <div class="grid grid--services">
+              <div class="kit-grid-cell">1</div><div class="kit-grid-cell">2</div><div class="kit-grid-cell">3</div>
+            </div>
+          </div>
+          <div class="card kit-grid-demo">
+            <h3>Один → два → четыре · <span class="kit-code">.grid--advantages</span></h3>
+            <p class="text-secondary">Преимущества: 1 → 2 с 768 px → 4 с 1024 px.</p>
+            <div class="grid grid--advantages">
+              <div class="kit-grid-cell">1</div><div class="kit-grid-cell">2</div><div class="kit-grid-cell">3</div><div class="kit-grid-cell">4</div>
+            </div>
+          </div>
+          <div class="card kit-grid-demo kit-grid-demo--wide">
+            <h3>Базовая сетка · 4 → 8 → 12 колонок</h3>
+            <p class="text-secondary">Двенадцать ячеек <span class="kit-code">.grid</span>; на 320 px видны четыре колонки, с 768 — восемь, с 1024 — двенадцать.</p>
+            <div class="grid kit-grid-map" aria-hidden="true">
+              <span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span><span class="kit-grid-map__cell"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="kit-visual-columns">
+          <div class="card kit-measure-panel">
+            <h3 class="kit-subtitle">Шкала отступов · 4 → 128 px</h3>
+            <p class="text-secondary">Каждая полоса имеет фактическую длину соответствующего токена. База — 4 px.</p>
+            <div class="kit-space-list">
+              <div class="kit-space-row"><span>--space-1</span><span class="kit-space-bar kit-space-bar--1"></span><span>4px</span></div>
+              <div class="kit-space-row"><span>--space-2</span><span class="kit-space-bar kit-space-bar--2"></span><span>8px</span></div>
+              <div class="kit-space-row"><span>--space-3</span><span class="kit-space-bar kit-space-bar--3"></span><span>12px</span></div>
+              <div class="kit-space-row"><span>--space-4</span><span class="kit-space-bar kit-space-bar--4"></span><span>16px</span></div>
+              <div class="kit-space-row"><span>--space-5</span><span class="kit-space-bar kit-space-bar--5"></span><span>20px</span></div>
+              <div class="kit-space-row"><span>--space-6</span><span class="kit-space-bar kit-space-bar--6"></span><span>24px</span></div>
+              <div class="kit-space-row"><span>--space-8</span><span class="kit-space-bar kit-space-bar--8"></span><span>32px</span></div>
+              <div class="kit-space-row"><span>--space-10</span><span class="kit-space-bar kit-space-bar--10"></span><span>40px</span></div>
+              <div class="kit-space-row"><span>--space-12</span><span class="kit-space-bar kit-space-bar--12"></span><span>48px</span></div>
+              <div class="kit-space-row"><span>--space-14</span><span class="kit-space-bar kit-space-bar--14"></span><span>56px</span></div>
+              <div class="kit-space-row"><span>--space-16</span><span class="kit-space-bar kit-space-bar--16"></span><span>64px</span></div>
+              <div class="kit-space-row"><span>--space-20</span><span class="kit-space-bar kit-space-bar--20"></span><span>80px</span></div>
+              <div class="kit-space-row"><span>--space-24</span><span class="kit-space-bar kit-space-bar--24"></span><span>96px</span></div>
+              <div class="kit-space-row"><span>--space-32</span><span class="kit-space-bar kit-space-bar--32"></span><span>128px</span></div>
+            </div>
+            <p class="text-caption">Горизонтальные поля контейнера: 16 → 24 → 32 px. Вертикаль секций: 56 → 80 → 96 px. Gap карточек: 16 → 24 px. Padding карточек: 20 → 24 px. Крупные раскладки: <code class="kit-code">.hero-layout</code> 7/5 и <code class="kit-code">.specialist-layout</code> 5/7 с 1024 px.</p>
+          </div>
+          <div class="stack stack--loose">
+            <div class="card kit-measure-panel">
+              <h3 class="kit-subtitle">Радиусы · 8 / 12 / 20 / 28 / 999 px</h3>
+              <div class="kit-radius-grid">
+              <div class="kit-radius-box kit-radius-box--sm">8px</div>
+              <div class="kit-radius-box kit-radius-box--md">12px</div>
+              <div class="kit-radius-box kit-radius-box--lg">20px</div>
+              <div class="kit-radius-box kit-radius-box--xl">28px</div>
+              <div class="kit-radius-box kit-radius-box--pill">999px</div>
+              </div>
+            </div>
+            <div class="card kit-measure-panel">
+              <h3 class="kit-subtitle">Тени · мягкие, без цветных свечений</h3>
+              <div class="kit-shadow-grid">
+              <div class="card kit-shadow-box kit-shadow-box--sm">--shadow-sm</div>
+              <div class="card kit-shadow-box kit-shadow-box--md">--shadow-md</div>
+              <div class="card kit-shadow-box kit-shadow-box--lg">--shadow-lg</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-buttons" data-kit-group="components" aria-labelledby="kit-buttons-title">
+        <header class="section__header">
+          <p class="eyebrow">05 · Кнопки</p>
+          <h2 id="kit-buttons-title">Кнопки</h2>
+          <p class="section__intro">Все утверждённые типы кнопок — реальные интерактивные элементы. Наведите указатель, нажмите или перейдите клавишей Tab: hover, active и focus-visible не имитируются статическими картинками.</p>
+        </header>
+
+        <div class="kit-demo-actions">
+          <div class="kit-demo-row">
+            <p class="kit-demo-row__label"><span class="kit-code">.btn--primary</span> · основное действие</p>
+            <button class="btn btn--primary" type="button" data-kit-demo-action="Основная кнопка">Основное действие</button>
+          </div>
+          <div class="kit-demo-row">
+            <p class="kit-demo-row__label"><span class="kit-code">.btn--secondary</span> · дополнительное действие</p>
+            <button class="btn btn--secondary" type="button" data-kit-demo-action="Вторичная кнопка">Дополнительное действие</button>
+          </div>
+          <div class="kit-demo-row">
+            <p class="kit-demo-row__label"><span class="kit-code">.btn--text</span> · текстовое действие</p>
+            <button class="btn btn--text" type="button" data-kit-demo-action="Текстовая кнопка">Текстовое действие</button>
+          </div>
+          <div class="kit-demo-row">
+            <p class="kit-demo-row__label"><span class="kit-code">.btn--icon</span> · иконочное действие с доступным именем</p>
+            <button class="btn btn--icon" type="button" aria-label="Демонстрационное иконочное действие" data-kit-demo-action="Иконочная кнопка"><span class="icon icon--ui-arrow-right" aria-hidden="true"></span></button>
+          </div>
+          <div class="kit-demo-row">
+            <p class="kit-demo-row__label"><span class="kit-code">disabled</span> · недоступное действие</p>
+            <button class="btn btn--primary" type="button" disabled>Недоступное действие</button>
+          </div>
+        </div>
+        <p class="kit-feedback">Каждое демонстрационное нажатие выводит фактический результат в уведомлении внизу экрана. Это не отправка данных и не имитация заявки. Обычная <a href="#kit-type">текстовая ссылка</a> подчёркнута по умолчанию; её focus-visible также виден при Tab.</p>
+      </section>
+
+      <section class="kit-section" id="kit-services" data-kit-group="components" aria-labelledby="kit-services-title">
+        <header class="section__header">
+          <p class="eyebrow">06 · Карточки услуг</p>
+          <h2 id="kit-services-title">Карточки услуг</h2>
+          <p class="section__intro">Три утверждённые услуги с оригинальными SVG-иллюстрациями. Выбрана может быть только одна карточка; «Подробнее» открывает общую панель. Числовая цена не используется — показана допустимая нечисловая пометка.</p>
+        </header>
+
+        <div class="grid grid--services" id="kit-services-grid">
+          <article class="card service-card" id="kit-service-land-survey" data-kit-service="land-survey" data-selected="true">
+            <span class="badge badge--selected service-card__selected"><span class="icon icon--status-success" aria-hidden="true"></span>Выбрано</span>
+            <div class="service-card__media"><img src="assets/images/service-land-survey.svg" width="640" height="480" alt="Иллюстрация услуги «Межевые планы»"></div>
+            <h3 class="service-card__title">Межевые планы</h3>
+            <p class="service-card__description">Демонстрационное описание для проверки карточки и её длины строки.</p>
+            <p class="price service-card__price kit-service-price" id="kit-service-price-land-survey">Демонстрационная стоимость</p>
+            <div class="service-card__actions">
+              <button class="btn btn--secondary" type="button" aria-controls="kit-service-details" aria-expanded="false" data-kit-service-details="land-survey">Подробнее</button>
+              <button class="btn btn--primary" type="button" aria-label="Заказать — демонстрационный выбор услуги «Межевые планы»" data-kit-select-service="land-survey">Заказать</button>
+            </div>
+          </article>
+          <article class="card service-card" id="kit-service-technical-plan" data-kit-service="technical-plan" data-selected="false">
+            <span class="badge badge--selected service-card__selected"><span class="icon icon--status-success" aria-hidden="true"></span>Выбрано</span>
+            <div class="service-card__media"><img src="assets/images/service-technical-plan.svg" width="640" height="480" alt="Иллюстрация услуги «Технические планы»"></div>
+            <h3 class="service-card__title">Технические планы</h3>
+            <p class="service-card__description">Демонстрационное описание для проверки карточки и её длины строки.</p>
+            <p class="price service-card__price kit-service-price" id="kit-service-price-technical-plan">Демонстрационная стоимость</p>
+            <div class="service-card__actions">
+              <button class="btn btn--secondary" type="button" aria-controls="kit-service-details" aria-expanded="false" data-kit-service-details="technical-plan">Подробнее</button>
+              <button class="btn btn--primary" type="button" aria-label="Заказать — демонстрационный выбор услуги «Технические планы»" data-kit-select-service="technical-plan">Заказать</button>
+            </div>
+          </article>
+          <article class="card service-card" id="kit-service-inspection" data-kit-service="inspection" data-selected="false">
+            <span class="badge badge--selected service-card__selected"><span class="icon icon--status-success" aria-hidden="true"></span>Выбрано</span>
+            <div class="service-card__media"><img src="assets/images/service-inspection.svg" width="640" height="480" alt="Иллюстрация услуги «Акты обследования»"></div>
+            <h3 class="service-card__title">Акты обследования</h3>
+            <p class="service-card__description">Демонстрационное описание для проверки карточки и её длины строки.</p>
+            <p class="price service-card__price kit-service-price" id="kit-service-price-inspection">Демонстрационная стоимость</p>
+            <div class="service-card__actions">
+              <button class="btn btn--secondary" type="button" aria-controls="kit-service-details" aria-expanded="false" data-kit-service-details="inspection">Подробнее</button>
+              <button class="btn btn--primary" type="button" aria-label="Заказать — демонстрационный выбор услуги «Акты обследования»" data-kit-select-service="inspection">Заказать</button>
+            </div>
+          </article>
+        </div>
+        <div class="notice notice--info kit-price-note">
+          <span class="icon icon--status-info" aria-hidden="true"></span>
+          <div class="notice__content">
+            <p class="notice__title">Демонстрационная стоимость</p>
+            <p class="notice__body">Это не число и не коммерческое предложение. Допустимая заглушка §20.4 позволяет показать выбор услуги без выдуманной цены. Для состояния без утверждённой цены ниже показана недоступная кнопка «Заказать» с текстом «Цена не указана».</p>
+          </div>
+        </div>
+        <div class="card kit-demo-row">
+          <p class="kit-demo-row__label"><strong>Отсутствие цены:</strong> «Цена не указана»; действие недоступно, причина видна текстом.</p>
+          <span class="price">Цена не указана</span>
+          <button class="btn btn--primary" type="button" disabled>Заказать</button>
+        </div>
+        <p class="kit-feedback kit-service-feedback" id="kit-service-feedback">Демонстрационно выбрана услуга «Межевые планы». Это не заказ и не отправка данных.</p>
+
+        <section class="service-panel" id="kit-service-details" aria-labelledby="kit-service-panel-title" hidden>
+          <div class="service-panel__header">
+            <div>
+              <p class="eyebrow">Общая раскрываемая панель</p>
+              <h3 class="service-panel__title" id="kit-service-panel-title">Межевые планы: подробнее</h3>
+            </div>
+            <button class="btn btn--icon" type="button" aria-label="Закрыть подробности" data-kit-service-close><span class="icon icon--ui-close" aria-hidden="true"></span></button>
+          </div>
+          <div class="service-panel__sections">
+            <section>
+              <h3 class="service-panel__section-title">Назначение</h3>
+              <p class="text-secondary">Демонстрационный текст для услуги «<span data-kit-detail-name>Межевые планы</span>». Он показывает компоновку и читаемость общей панели, но не является описанием реальной услуги.</p>
+            </section>
+            <section>
+              <h3 class="service-panel__section-title">Состав работ</h3>
+              <p class="text-secondary">Текст-заполнитель для проверки отступов, длины строки и списка внутри расширенной панели.</p>
+            </section>
+            <section>
+              <h3 class="service-panel__section-title">Результат</h3>
+              <p class="text-secondary">Демонстрационный текст. Сроки, документы и заверения здесь не приводятся.</p>
+            </section>
+          </div>
+          <div class="service-panel__actions">
+            <button class="btn btn--secondary" type="button" data-kit-service-close>Закрыть подробности</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="kit-section" id="kit-cards" data-kit-group="components" aria-labelledby="kit-cards-title">
+        <header class="section__header">
+          <p class="eyebrow">07 · Другие карточки</p>
+          <h2 id="kit-cards-title">Другие карточки</h2>
+          <p class="section__intro">Карточки преимуществ, доверия, контактов и визитка специалиста. Все подписи демонстрационные; телефоны, адреса, ФИО, документы, отзывы и ссылки на реестр не выдумываются.</p>
+        </header>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Преимущества · 1 → 2 → 4 колонки</h3>
+          <div class="grid grid--advantages">
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-precision" aria-hidden="true"></span></span>
+            <h3>Точность</h3>
+            <p class="advantage-card__text">Демонстрационная карточка преимущества. Это не обещание и не утверждение о специалисте.</p>
+          </article>
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-documents" aria-hidden="true"></span></span>
+            <h3>Документы</h3>
+            <p class="advantage-card__text">Демонстрационная карточка преимущества. Текст-заполнитель для проверки сетки.</p>
+          </article>
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-support" aria-hidden="true"></span></span>
+            <h3>Сопровождение</h3>
+            <p class="advantage-card__text">Демонстрационная карточка преимущества. Не является рекламным утверждением.</p>
+          </article>
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-technology" aria-hidden="true"></span></span>
+            <h3>Технологии</h3>
+            <p class="advantage-card__text">Демонстрационная карточка преимущества. Используется только для показа стилей.</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Доверие · спокойные неинтерактивные карточки</h3>
+          <div class="grid grid--trust">
+            <article class="card trust-card">
+              <span class="icon-tile"><span class="icon icon--trust-sro" aria-hidden="true"></span></span>
+              <h3>Демонстрационная карточка доверия</h3>
+              <p class="trust-card__text">Здесь появятся только подтверждённые сведения. Сейчас текст является заполнителем и не утверждает членство или квалификацию.</p>
+            </article>
+            <article class="card trust-card">
+              <span class="icon-tile"><span class="icon icon--trust-registry" aria-hidden="true"></span></span>
+              <h3>Будущая ссылка на реестр</h3>
+              <p class="trust-card__text">Ссылка не добавляется, чтобы не указывать на несуществующую запись. Без подтверждённых данных карточка остаётся информационным заполнителем.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Контакты · 1 → 3 колонки</h3>
+          <div class="grid grid--contacts">
+          <article class="card contact-card">
+            <span class="icon-tile"><span class="icon icon--contact-phone" aria-hidden="true"></span></span>
+            <h3>Телефон</h3>
+            <p class="contact-card__text">Демонстрационная карточка. Реальные контактные данные не указаны.</p>
+          </article>
+          <article class="card contact-card">
+            <span class="icon-tile"><span class="icon icon--contact-email" aria-hidden="true"></span></span>
+            <h3>Электронная почта</h3>
+            <p class="contact-card__text">Демонстрационная карточка. Реальные контактные данные не указаны.</p>
+          </article>
+          <article class="card contact-card">
+            <span class="icon-tile"><span class="icon icon--contact-region" aria-hidden="true"></span></span>
+            <h3>Регион</h3>
+            <p class="contact-card__text">Демонстрационная карточка. Реальные контактные данные не указаны.</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Визитка специалиста · утверждённый заполнитель</h3>
+          <article class="card kit-specialist">
+            <div class="specialist-layout">
+              <figure class="kit-media-special">
+                <div class="media-frame media-frame--portrait"><img src="assets/images/specialist-placeholder.svg" width="640" height="800" alt="Нейтральный геометрический заполнитель вместо фотографии специалиста"></div>
+                <figcaption class="media-caption">PH-01 · нейтральный заполнитель, не портрет человека.</figcaption>
+              </figure>
+              <div class="stack stack--loose">
+                <p class="eyebrow">Демонстрационная визитка</p>
+                <h3>Имя специалиста не указано</h3>
+                <p class="lead">ФИО, специализация и описание появятся только после подтверждения. Сейчас показана визуальная структура визитки.</p>
+                <p class="text-secondary">Заполнитель не является фотографией человека. Вымышленные сведения о квалификации, стаже или документах не используются.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-form" data-kit-group="components" aria-labelledby="kit-form-title">
+        <header class="section__header">
+          <p class="eyebrow">08 · Поля и формы</p>
+          <h2 id="kit-form-title">Поля и формы</h2>
+          <p class="section__intro">Только демонстрация компонентов формы. Это не форма заявки: она не отправляет и не сохраняет данные, не выполняет производственную валидацию. Ошибки и фокус включаются демонстрационными кнопками.</p>
+        </header>
+
+        <form class="request-form" id="kit-demo-form" novalidate autocomplete="off" aria-labelledby="kit-form-title">
+          <div class="notice notice--error kit-error-summary" id="kit-error-summary" role="alert" tabindex="-1" hidden>
+            <span class="icon icon--status-error" aria-hidden="true"></span>
+            <div class="notice__content">
+              <p class="notice__title">Проверьте демонстрационные поля</p>
+              <p class="notice__body">Это модельные состояния ошибок для UI Kit. Фокус переведён на первое невалидное поле.</p>
+              <ul class="kit-list">
+                <li><a href="#kit-demo-name">Укажите имя.</a></li>
+                <li><a href="#kit-demo-email">Проверьте адрес электронной почты.</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="form-grid">
+              <div class="field">
+                <label class="field__label" for="kit-demo-normal">Обычное поле</label>
+                <input class="field__control" id="kit-demo-normal" name="kit-demo-normal" type="text" placeholder="Введите демонстрационное значение" aria-describedby="kit-demo-normal-hint" autocomplete="off">
+                <p class="field__hint" id="kit-demo-normal-hint">Подпись связана с контролом; placeholder — только подсказка о формате.</p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="kit-demo-filled">Заполненное поле</label>
+                <input class="field__control" id="kit-demo-filled" name="kit-demo-filled" type="text" value="Демо-заказчик" aria-describedby="kit-demo-filled-hint" autocomplete="off">
+                <p class="field__hint" id="kit-demo-filled-hint">Значение «Демо-заказчик» — безопасный обезличенный образец.</p>
+              </div>
+              <div class="field" data-kit-demo-invalid>
+                <label class="field__label" for="kit-demo-name">Поле с демонстрационной ошибкой</label>
+                <input class="field__control" id="kit-demo-name" name="kit-demo-name" type="text" placeholder="Введите имя" aria-describedby="kit-demo-name-hint" aria-errormessage="kit-demo-name-error" autocomplete="off">
+                <p class="field__hint" id="kit-demo-name-hint">Нажмите «Показать демонстрационные ошибки» — поле получит aria-invalid и связанный текст.</p>
+                <p class="field__error" id="kit-demo-name-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span>Демонстрационное состояние: имя не заполнено.</span></p>
+              </div>
+              <div class="field" data-kit-demo-invalid>
+                <label class="field__label" for="kit-demo-email">Электронная почта · демонстрационное значение</label>
+                <input class="field__control" id="kit-demo-email" name="kit-demo-email" type="email" value="demo@example.invalid" aria-describedby="kit-demo-email-hint" aria-errormessage="kit-demo-email-error" autocomplete="off">
+                <p class="field__hint" id="kit-demo-email-hint">Домен example.invalid зарезервирован для примеров; это не реальный адрес.</p>
+                <p class="field__error" id="kit-demo-email-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span>Демонстрационное состояние: адрес не проходит проверку.</span></p>
+              </div>
+              <div class="field kit-field-readonly">
+                <label class="field__label" for="kit-demo-readonly">Поле только для чтения</label>
+                <input class="field__control" id="kit-demo-readonly" name="kit-demo-readonly" type="text" value="Демонстрационное значение" aria-describedby="kit-demo-readonly-hint" readonly autocomplete="off">
+                <p class="field__hint" id="kit-demo-readonly-hint">Значение нельзя редактировать; это не disabled.</p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="kit-demo-disabled">Недоступное поле</label>
+                <input class="field__control" id="kit-demo-disabled" name="kit-demo-disabled" type="text" placeholder="Недоступное значение" aria-describedby="kit-demo-disabled-hint" disabled autocomplete="off">
+                <p class="field__hint" id="kit-demo-disabled-hint">Disabled: элемент недоступен для редактирования и не получает фокус.</p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="kit-demo-focus">Поле для показа фокуса</label>
+                <input class="field__control" id="kit-demo-focus" name="kit-demo-focus" type="text" placeholder="Фокус по кнопке или Tab" aria-describedby="kit-demo-focus-hint" autocomplete="off">
+                <p class="field__hint" id="kit-demo-focus-hint">Сфокусируйте вручную или нажмите кнопку ниже.</p>
+              </div>
+            <div class="field">
+              <label class="field__label" for="kit-service-select">Услуга · демонстрационный выбор</label>
+              <select class="field__control" id="kit-service-select" name="kit-service-select" aria-describedby="kit-service-select-hint">
+                    <option value="land-survey" selected>Межевые планы</option>
+                    <option value="technical-plan">Технические планы</option>
+                    <option value="inspection">Акты обследования</option>
+              </select>
+              <p class="field__hint" id="kit-service-select-hint">Связан с выбранной карточкой выше. Изменение выбора — только демонстрационное состояние.</p>
+            </div>
+            <div class="field form-grid__full">
+              <label class="field__label" for="kit-demo-comment">Комментарий · демонстрационное поле</label>
+              <textarea class="field__control" id="kit-demo-comment" name="kit-demo-comment" rows="4" placeholder="Демонстрационный текст комментария"></textarea>
+              <p class="field__hint">Textarea: минимум 120 px, ручное изменение размера по вертикали.</p>
+            </div>
+            <div class="cost-summary form-grid__full" aria-readonly="true">
+              <span class="cost-summary__label">Стоимость услуги</span>
+              <p class="cost-summary__value">Демонстрационная стоимость</p>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn--primary" type="button" data-kit-action="show-errors">Показать демонстрационные ошибки</button>
+            <button class="btn btn--secondary" type="button" data-kit-action="clear-errors">Очистить ошибки</button>
+            <button class="btn btn--text" type="button" data-kit-focus-target="#kit-demo-focus">Показать фокус на поле</button>
+          </div>
+          <p class="kit-feedback kit-form-feedback">Кнопки с <code class="kit-code">type="button"</code> не отправляют форму. Производственная маска и правила валидации не подключены; значения остаются обезличенными.</p>
+        </form>
+      </section>
+
+      <section class="kit-section" id="kit-notices" data-kit-group="components" aria-labelledby="kit-notices-title">
+        <header class="section__header">
+          <p class="eyebrow">09 · Уведомления</p>
+          <h2 id="kit-notices-title">Уведомления</h2>
+          <p class="section__intro">Четыре статусных состояния с различающимися текстом, иконкой, фоном и границей. Живой результат действий выводится внизу экрана через область role="status" и не исчезает мгновенно.</p>
+        </header>
+
+        <div class="kit-notice-grid">
+          <div class="notice notice--info" id="kit-notice-info"><span class="icon icon--status-info" aria-hidden="true"></span><div class="notice__content"><p class="notice__title">Информация</p><p class="notice__body">Нейтральное пояснение. Иконка и заголовок дополняют цвет.</p></div></div>
+          <div class="notice notice--success" id="kit-notice-success"><span class="icon icon--status-success" aria-hidden="true"></span><div class="notice__content"><p class="notice__title">Успешно</p><p class="notice__body">Демонстрационное действие завершилось. Реальный пример — копирование текста черновика.</p></div></div>
+          <div class="notice notice--warning" id="kit-notice-warning"><span class="icon icon--status-warning" aria-hidden="true"></span><div class="notice__content"><p class="notice__title">Предупреждение</p><p class="notice__body">Требует внимания. Пример — автоматическое копирование недоступно, текст выделен вручную.</p></div></div>
+          <div class="notice notice--error" id="kit-notice-error"><span class="icon icon--status-error" aria-hidden="true"></span><div class="notice__content"><p class="notice__title">Ошибка</p><p class="notice__body">Сообщение об ошибке сопровождается текстом и иконкой; цвет не является единственным признаком.</p></div></div>
+        </div>
+        <p class="kit-feedback">Уведомление о результате действия использует существующие классы <code class="kit-code">.notice</code> и <code class="kit-code">.notice--*</code>. Оно не является сообщением об успешной отправке заявки.</p>
+      </section>
+
+      <section class="kit-section" id="kit-faq" data-kit-group="components" aria-labelledby="kit-faq-title">
+        <header class="section__header">
+          <p class="eyebrow">10 · FAQ и раскрывающиеся панели</p>
+          <h2 id="kit-faq-title">FAQ и раскрывающиеся панели</h2>
+          <p class="section__intro">Нативные details / summary показывают закрытое и открытое состояния. Они работают с клавиатуры без JavaScript; кнопка «Подробнее» в разделе услуг управляет общей панелью через aria-expanded и aria-controls.</p>
+        </header>
+
+        <div class="faq" id="kit-faq-list">
+          <details class="faq__item" open>
+            <summary class="faq__question"><span>Демонстрационный вопрос: как выглядит открытое состояние?</span><span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Ответ виден сразу после вопроса. Нативный details сохраняет доступность без JavaScript; вращающийся шеврон и фон — дополнительные визуальные признаки.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question"><span>Демонстрационный вопрос: как проверить клавиатуру?</span><span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Перейдите к вопросу клавишей Tab и нажмите Enter или Пробел. Повторное нажатие закрывает строку. Это не текст консультации.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question"><span>Демонстрационный вопрос: где общая панель услуг?</span><span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Общая панель услуг расположена сразу под карточками. «Подробнее» открывает её для выбранной карточки; Escape и кнопка закрытия возвращают фокус на инициатора.</p></div>
+          </details>
+        </div>
+        <p class="kit-feedback">Collapsed-состояние: две нижние строки закрыты. В браузере открытое состояние у строки определяется атрибутом <code class="kit-code">open</code>.</p>
+      </section>
+
+      <section class="kit-section" id="kit-draft" data-kit-group="components" aria-labelledby="kit-draft-title">
+        <header class="section__header">
+          <p class="eyebrow">11 · Черновик заявки</p>
+          <h2 id="kit-draft-title">Черновик заявки</h2>
+          <p class="section__intro">Визуальный образец карточки черновика. Текст статичен и обезличен; кнопки копирования и скачивания работают только с ним и не формируют заявку. Очистка сбрасывает только демонстрационное представление.</p>
+        </header>
+
+        <div class="draft-card" id="kit-draft-card">
+          <div class="draft-card__header">
+            <h3 class="draft-card__title" id="kit-draft-heading">Черновик заявки · демонстрация</h3>
+            <span class="badge badge--warning" id="kit-draft-badge"><span class="icon icon--draft-unsubmitted" aria-hidden="true"></span><span id="kit-draft-badge-text">Не отправлено</span></span>
+          </div>
+          <p class="text-secondary">Образец предназначен для проверки визуального оформления и локальных действий. Он не создаётся из полей формы и не передаётся специалисту.</p>
+          <div class="draft-card__text kit-draft-text" id="kit-draft-text" tabindex="0" role="group" aria-labelledby="kit-draft-heading">Демонстрационный черновик · обезличенный образец
+
+Услуга: Межевые планы (демо)
+Стоимость: Демонстрационная стоимость (не числовая цена)
+Заказчик: Демо-заказчик
+Телефон: не указан
+Электронная почта: не указана
+
+Это не заявка и не оферта. Текст предназначен только для проверки копирования и скачивания TXT.
+</div>
+          <p class="text-caption">Текст можно выделить вручную и скопировать сочетанием клавиш. При отказе автоматического копирования он выделяется автоматически.</p>
+          <div class="draft-card__actions">
+            <button class="btn btn--secondary" id="kit-draft-copy" type="button"><span class="icon icon--action-copy" aria-hidden="true"></span>Копировать</button>
+            <button class="btn btn--secondary" id="kit-draft-download" type="button"><span class="icon icon--action-download" aria-hidden="true"></span>Скачать TXT</button>
+            <button class="btn btn--text" id="kit-draft-clear" type="button"><span class="icon icon--action-clear" aria-hidden="true"></span>Очистить</button>
+          </div>
+          <p class="kit-feedback kit-draft-feedback" id="kit-draft-feedback">Действия выполняются только с демонстрационным текстом; данные не сохранены и никуда не отправлены.</p>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-navigation" data-kit-group="components" aria-labelledby="kit-navigation-title">
+        <header class="section__header">
+          <p class="eyebrow">12 · Навигация</p>
+          <h2 id="kit-navigation-title">Навигация</h2>
+          <p class="section__intro">Фиксированная шапка, горизонтальные пункты, мобильное меню и переходы по якорям — реальные элементы этой страницы. Активный пункт в содержании и шапке обновляется при прокрутке и обозначен не только цветом.</p>
+        </header>
+
+        <div class="card kit-nav-demo">
+          <p class="text-secondary">На широком экране в шапке показаны четыре группы разделов; ниже 1024 px они заменяются кнопкой-бургером. Мобильное меню открывается под шапкой, прокручивается при необходимости, закрывается по выбору пункта, повторному нажатию, клику вне меню и Escape с возвратом фокуса на кнопку. Содержание слева/сверху отслеживает текущий раздел через <code class="kit-code">aria-current="location"</code>.</p>
+          <div class="kit-nav-demo__link-row">
+            <a class="kit-toc-link-example kit-toc-link-example--current" href="#kit-navigation">Текущий раздел</a>
+            <a class="kit-toc-link-example" href="#kit-graphics">Обычный пункт</a>
+            <a class="btn btn--secondary" href="#kit-top">К началу страницы</a>
+          </div>
+          <p class="small">Пример выше показывает, как активный пункт получает фон, подчёркивание и более сильный вес. Реальный активный пункт находится в содержании и шапке.</p>
+          <p class="text-secondary">Кнопка «Наверх» появляется после первого экрана в правом нижнем углу. Это ссылка на начало страницы с видимым фокусным кольцом; при <code class="kit-code">prefers-reduced-motion</code> переход становится мгновенным.</p>
+        </div>
+      </section>
+
+      <section class="kit-section" id="kit-graphics" data-kit-group="graphics" aria-labelledby="kit-graphics-title">
+        <header class="section__header">
+          <p class="eyebrow">13 · Графические ресурсы</p>
+          <h2 id="kit-graphics-title">Графические ресурсы</h2>
+          <p class="section__intro">24 утверждённые SVG-иконки, три иллюстрации услуг, обе версии Hero, заполнитель специалиста и Open Graph. Исходные файлы не изменяются; иконки окрашиваются через currentColor как CSS-маски.</p>
+        </header>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">24 утверждённые SVG-иконки</h3>
+          <p class="text-secondary">Каждая иконка — отдельный элемент <span class="kit-code">.icon.icon--*</span>. Видимая подпись содержит имя файла и назначение; сами иконки декоративны и скрыты от вспомогательных технологий.</p>
+          <div class="kit-icon-grid" id="kit-icon-grid">
+          <div class="card kit-icon-item" data-kit-icon="action-clear">
+            <div class="kit-icon-item__body"><span class="icon icon--action-clear" aria-hidden="true"></span><span><span class="kit-icon-item__name">action-clear</span><span class="kit-icon-item__human">Очистить</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="action-copy">
+            <div class="kit-icon-item__body"><span class="icon icon--action-copy" aria-hidden="true"></span><span><span class="kit-icon-item__name">action-copy</span><span class="kit-icon-item__human">Копировать</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="action-download">
+            <div class="kit-icon-item__body"><span class="icon icon--action-download" aria-hidden="true"></span><span><span class="kit-icon-item__name">action-download</span><span class="kit-icon-item__human">Скачать</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="action-to-top">
+            <div class="kit-icon-item__body"><span class="icon icon--action-to-top" aria-hidden="true"></span><span><span class="kit-icon-item__name">action-to-top</span><span class="kit-icon-item__human">Наверх</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="advantage-documents">
+            <div class="kit-icon-item__body"><span class="icon icon--advantage-documents" aria-hidden="true"></span><span><span class="kit-icon-item__name">advantage-documents</span><span class="kit-icon-item__human">Документы</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="advantage-precision">
+            <div class="kit-icon-item__body"><span class="icon icon--advantage-precision" aria-hidden="true"></span><span><span class="kit-icon-item__name">advantage-precision</span><span class="kit-icon-item__human">Точность</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="advantage-support">
+            <div class="kit-icon-item__body"><span class="icon icon--advantage-support" aria-hidden="true"></span><span><span class="kit-icon-item__name">advantage-support</span><span class="kit-icon-item__human">Сопровождение</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="advantage-technology">
+            <div class="kit-icon-item__body"><span class="icon icon--advantage-technology" aria-hidden="true"></span><span><span class="kit-icon-item__name">advantage-technology</span><span class="kit-icon-item__human">Технологии</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="advantage-time">
+            <div class="kit-icon-item__body"><span class="icon icon--advantage-time" aria-hidden="true"></span><span><span class="kit-icon-item__name">advantage-time</span><span class="kit-icon-item__human">Время</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="contact-email">
+            <div class="kit-icon-item__body"><span class="icon icon--contact-email" aria-hidden="true"></span><span><span class="kit-icon-item__name">contact-email</span><span class="kit-icon-item__human">Электронная почта</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="contact-phone">
+            <div class="kit-icon-item__body"><span class="icon icon--contact-phone" aria-hidden="true"></span><span><span class="kit-icon-item__name">contact-phone</span><span class="kit-icon-item__human">Телефон</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="contact-region">
+            <div class="kit-icon-item__body"><span class="icon icon--contact-region" aria-hidden="true"></span><span><span class="kit-icon-item__name">contact-region</span><span class="kit-icon-item__human">Регион</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="draft-unsubmitted">
+            <div class="kit-icon-item__body"><span class="icon icon--draft-unsubmitted" aria-hidden="true"></span><span><span class="kit-icon-item__name">draft-unsubmitted</span><span class="kit-icon-item__human">Не отправлено</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="status-error">
+            <div class="kit-icon-item__body"><span class="icon icon--status-error" aria-hidden="true"></span><span><span class="kit-icon-item__name">status-error</span><span class="kit-icon-item__human">Ошибка</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="status-info">
+            <div class="kit-icon-item__body"><span class="icon icon--status-info" aria-hidden="true"></span><span><span class="kit-icon-item__name">status-info</span><span class="kit-icon-item__human">Информация</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="status-success">
+            <div class="kit-icon-item__body"><span class="icon icon--status-success" aria-hidden="true"></span><span><span class="kit-icon-item__name">status-success</span><span class="kit-icon-item__human">Успех</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="status-warning">
+            <div class="kit-icon-item__body"><span class="icon icon--status-warning" aria-hidden="true"></span><span><span class="kit-icon-item__name">status-warning</span><span class="kit-icon-item__human">Предупреждение</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="trust-registry">
+            <div class="kit-icon-item__body"><span class="icon icon--trust-registry" aria-hidden="true"></span><span><span class="kit-icon-item__name">trust-registry</span><span class="kit-icon-item__human">Реестр</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="trust-sro">
+            <div class="kit-icon-item__body"><span class="icon icon--trust-sro" aria-hidden="true"></span><span><span class="kit-icon-item__name">trust-sro</span><span class="kit-icon-item__human">СРО</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="ui-arrow-right">
+            <div class="kit-icon-item__body"><span class="icon icon--ui-arrow-right" aria-hidden="true"></span><span><span class="kit-icon-item__name">ui-arrow-right</span><span class="kit-icon-item__human">Стрелка вправо</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="ui-chevron-down">
+            <div class="kit-icon-item__body"><span class="icon icon--ui-chevron-down" aria-hidden="true"></span><span><span class="kit-icon-item__name">ui-chevron-down</span><span class="kit-icon-item__human">Раскрыть</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="ui-close">
+            <div class="kit-icon-item__body"><span class="icon icon--ui-close" aria-hidden="true"></span><span><span class="kit-icon-item__name">ui-close</span><span class="kit-icon-item__human">Закрыть</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="ui-external-link">
+            <div class="kit-icon-item__body"><span class="icon icon--ui-external-link" aria-hidden="true"></span><span><span class="kit-icon-item__name">ui-external-link</span><span class="kit-icon-item__human">Внешняя ссылка</span></span></div>
+          </div>
+          <div class="card kit-icon-item" data-kit-icon="ui-menu">
+            <div class="kit-icon-item__body"><span class="icon icon--ui-menu" aria-hidden="true"></span><span><span class="kit-icon-item__name">ui-menu</span><span class="kit-icon-item__human">Меню</span></span></div>
+          </div>
+          </div>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Три иллюстрации услуг</h3>
+          <div class="kit-art-grid">
+          <figure class="card kit-art">
+            <img src="assets/images/service-land-survey.svg" width="640" height="480" alt="Иллюстрация услуги «Межевые планы»: земельный участок, границы и геодезические измерения">
+            <figcaption><span class="kit-art__title">IL-01 · Межевые планы</span><br><span class="kit-code">assets/images/service-land-survey.svg</span> · 640 × 480 · 4:3</figcaption>
+          </figure>
+          <figure class="card kit-art">
+            <img src="assets/images/service-technical-plan.svg" width="640" height="480" alt="Иллюстрация услуги «Технические планы»: изометрическая модель здания и поэтажный план">
+            <figcaption><span class="kit-art__title">IL-02 · Технические планы</span><br><span class="kit-code">assets/images/service-technical-plan.svg</span> · 640 × 480 · 4:3</figcaption>
+          </figure>
+          <figure class="card kit-art">
+            <img src="assets/images/service-inspection.svg" width="640" height="480" alt="Иллюстрация услуги «Акты обследования»: площадка, следы фундамента, лист и средства измерения">
+            <figcaption><span class="kit-art__title">IL-03 · Акты обследования</span><br><span class="kit-code">assets/images/service-inspection.svg</span> · 640 × 480 · 4:3</figcaption>
+          </figure>
+          </div>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Hero · адаптивные WebP-версии</h3>
+          <figure class="card kit-art">
+            <div class="media-frame media-frame--hero"><img src="assets/images/hero-estate-1600.webp" srcset="assets/images/hero-estate-800.webp 800w, assets/images/hero-estate-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1023px) calc(100vw - 48px), 960px" width="1600" height="1000" alt="Современный загородный дом с благоустроенным земельным участком, газоном и садом"></div>
+            <figcaption><span class="kit-art__title">HR-01 / HR-02 · Hero 16:10</span><br>Условная иллюстрация, не фотография реального объекта. 1600 × 1000 и 800 × 500; атрибут srcset выбирает версию по ширине окна.</figcaption>
+          </figure>
+        </div>
+
+        <div class="kit-subsection">
+          <h3 class="kit-subtitle">Заполнитель специалиста и Open Graph</h3>
+          <div class="kit-art-grid">
+            <figure class="card kit-art">
+              <div class="media-frame media-frame--portrait"><img src="assets/images/specialist-placeholder.svg" width="640" height="800" alt="Нейтральный геометрический заполнитель вместо фотографии специалиста"></div>
+              <figcaption><span class="kit-art__title">PH-01 · заполнитель 4:5</span><br>Не портрет человека; используется до появления подтверждённой фотографии.</figcaption>
+            </figure>
+            <figure class="card kit-art">
+              <img src="assets/images/og-neurokadastr-1200x630.png" width="1200" height="630" alt="Open Graph «Нейрокадастр»: кадастровые услуги для вашей земли и недвижимости; Межевые планы, Технические планы, Акты обследования">
+              <figcaption><span class="kit-art__title">OG-01 · Open Graph 1200 × 630</span><br>PNG RGB, sRGB, непрозрачный; подпись об условной иллюстрации внутри изображения.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="notice notice--info">
+          <span class="icon icon--status-info" aria-hidden="true"></span>
+          <div class="notice__content"><p class="notice__title">Локальная проверка графики</p><p class="notice__body">Все 24 маски загружаются из утверждённых SVG по относительным путям через file://. Для декоративных изображений используется пустой ALT или aria-hidden; информативные изображения имеют текстовое описание. Цвет иконок наследуется через currentColor без изменения исходных файлов.</p></div>
+        </div>
+      </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container kit-footer">
+      <p class="text-secondary">Нейрокадастр Web 1.0 · UI Kit дизайн-системы · итерация №4.7.</p>
+      <p class="text-secondary">Вспомогательная локальная страница. Не является коммерческим лендингом, не включается в основную навигацию и sitemap; noindex не является средством защиты информации.</p>
+    </div>
+  </footer>
+
+  <div class="notice notice--info kit-live" id="kit-live" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <span class="icon icon--status-info" id="kit-live-icon" aria-hidden="true"></span>
+    <div class="notice__content"><p class="notice__body" id="kit-live-text"></p></div>
+  </div>
+
+  <a class="back-to-top" id="kit-back-to-top" href="#kit-top" aria-label="Наверх" hidden>
+    <span class="icon icon--action-to-top" aria-hidden="true"></span>
+  </a>
+
+  <script src="js/ui-kit.js" defer></script>
+</body>
+</html>

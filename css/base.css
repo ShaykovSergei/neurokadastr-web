@@ -1,0 +1,287 @@
+/* ==========================================================================
+   Нейрокадастр Web 1.0 · css/base.css
+   Локальные шрифты, нормализация, базовая типографика, фокус и утилиты.
+   Подключается после variables.css. Относительные пути идут от css/.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/manrope-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  src: url("../assets/fonts/golos-text-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + var(--space-4));
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-inline-size: 0;
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-page);
+  overflow-wrap: break-word;
+}
+
+:target {
+  scroll-margin-block-start: calc(var(--header-height) + var(--space-4));
+}
+
+::selection {
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-selected);
+}
+
+/* Заголовки: Manrope, утверждённые шкала, межстрочные и межбуквенные интервалы. */
+h1,
+h2,
+h3 {
+  margin-block: 0;
+  font-family: var(--font-heading);
+  color: var(--color-text-primary);
+  overflow-wrap: break-word;
+  hyphens: auto;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-h1);
+  letter-spacing: var(--letter-spacing-h1);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-h2);
+  letter-spacing: var(--letter-spacing-h2);
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-h3);
+  letter-spacing: var(--letter-spacing-h3);
+}
+
+p {
+  margin-block: 0 var(--space-4);
+}
+
+p:last-child {
+  margin-block-end: 0;
+}
+
+ul,
+ol {
+  margin-block: 0 var(--space-4);
+  padding-inline-start: 1.25em;
+}
+
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+b,
+strong {
+  font-weight: var(--font-weight-semibold);
+}
+
+small {
+  font-size: var(--font-size-secondary);
+  line-height: var(--line-height-secondary);
+}
+
+/* Ролевые классы текста и числовых элементов. */
+.lead {
+  max-inline-size: 60ch;
+  margin-block: 0;
+  font-size: var(--font-size-lead);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-lead);
+}
+
+.text-secondary {
+  font-size: var(--font-size-secondary);
+  line-height: var(--line-height-secondary);
+  color: var(--color-text-secondary);
+}
+
+.text-caption,
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-caption);
+  color: var(--color-text-secondary);
+}
+
+.prose {
+  max-inline-size: 65ch;
+}
+
+.price {
+  margin-block: 0;
+  font-family: var(--font-heading);
+  font-size: var(--font-size-price);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-price);
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ссылки: видимое подчёркивание, контрастные состояния из DR-03. */
+a {
+  color: var(--color-link);
+  text-decoration: underline;
+  text-decoration-thickness: max(1px, 0.08em);
+  text-underline-offset: 0.16em;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+:where(a):hover {
+  color: var(--color-link-hover);
+}
+
+:where(a):active {
+  color: var(--color-link-active);
+}
+
+a[href^="#"] {
+  overflow-wrap: anywhere;
+}
+
+/* Предсказуемая основа элементов форм; вид компонентов задаёт components.css. */
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+  cursor: not-allowed;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  max-inline-size: 100%;
+}
+
+img,
+video {
+  block-size: auto;
+}
+
+img {
+  display: block;
+}
+
+/* Единый видимый клавиатурный фокус; системный outline не отключается. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: var(--focus-outline-width) solid var(--color-focus-ring);
+  outline-offset: var(--focus-outline-offset);
+}
+
+/* Семантическое скрытие: контент остаётся доступен вспомогательным технологиям. */
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  inline-size: 1px !important;
+  block-size: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: var(--z-skip-link);
+  inset-block-start: var(--space-3);
+  inset-inline-start: var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--control-height);
+  padding-inline: var(--space-4);
+  border: var(--border-width-base) solid var(--color-link);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  color: var(--color-link);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
