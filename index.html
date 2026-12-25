@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Нейрокадастр — кадастровые услуги для вашей земли и недвижимости</title>
+  <meta name="description" content="Кадастровые услуги для вашей земли и недвижимости: межевые планы, технические планы и акты обследования. Понятно о стоимости, документах и сроках.">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header site-header--landing">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="#top" aria-label="Нейрокадастр — в начало страницы">
+        <img class="site-header__logo" src="assets/logo/LC-02-color-light.svg" width="884" height="148" alt="Нейрокадастр">
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#services">Услуги</a></li>
+          <li><a class="site-nav__link" href="#specialist">О специалисте</a></li>
+          <li><a class="site-nav__link" href="#process">Этапы</a></li>
+          <li><a class="site-nav__link" href="#faq">Вопросы</a></li>
+          <li><a class="site-nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--primary site-header__cta" href="#services">Выбрать услугу</a>
+        <details class="menu-toggle" id="mobile-menu">
+          <summary class="btn btn--icon" id="mobile-menu-toggle" aria-controls="mobile-nav">
+            <span class="visually-hidden">Меню разделов</span>
+            <span class="icon icon--ui-menu" aria-hidden="true"></span>
+          </summary>
+          <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация">
+            <ul class="mobile-nav__list">
+              <li><a class="mobile-nav__link" href="#services">Услуги</a></li>
+              <li><a class="mobile-nav__link" href="#specialist">О специалисте</a></li>
+              <li><a class="mobile-nav__link" href="#process">Этапы</a></li>
+              <li><a class="mobile-nav__link" href="#faq">Вопросы</a></li>
+              <li><a class="mobile-nav__link" href="#contacts">Контакты</a></li>
+              <li class="container"><a class="btn btn--primary btn--block" href="#services">Выбрать услугу</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <section class="section landing-hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="stack stack--loose landing-hero__copy">
+          <h1 id="hero-title">Кадастровые услуги для вашей земли и недвижимости</h1>
+          <p class="lead">Межевые планы, технические планы и акты обследования. Понятно о стоимости, документах и сроках</p>
+          <div class="landing-hero__actions">
+            <a class="btn btn--primary" href="#services">Выбрать услугу<span class="icon icon--ui-arrow-right" aria-hidden="true"></span></a>
+            <a class="btn btn--secondary" href="#specialist">О кадастровом инженере</a>
+          </div>
+        </div>
+        <figure class="landing-hero__visual">
+          <div class="media-frame media-frame--hero">
+            <img src="assets/images/hero-estate-1600.webp"
+                 srcset="assets/images/hero-estate-800.webp 800w, assets/images/hero-estate-1600.webp 1600w"
+                 sizes="(min-width: 1264px) 490px, (min-width: 1024px) calc(41.6667vw - 36.6667px), (min-width: 480px) calc(100vw - 48px), calc(100vw - 32px)"
+                 width="1600" height="1000"
+                 alt="Современный загородный дом с благоустроенным земельным участком, газоном и садом"
+                 loading="eager" fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="media-caption">Иллюстративное изображение: условный загородный дом, не фотография выполненного объекта.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--subtle landing-advantages" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="advantages-title">Преимущества</h2>
+        </header>
+        <div class="grid grid--advantages">
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-precision" aria-hidden="true"></span></span>
+            <h3>Точность</h3>
+            <p class="advantage-card__text">Внимательное отношение к исходным данным, измерениям и характеристикам объектов недвижимости.</p>
+          </article>
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-documents" aria-hidden="true"></span></span>
+            <h3>Документы</h3>
+            <p class="advantage-card__text">Подготовка кадастровой документации с учётом действующих требований законодательства.</p>
+          </article>
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-support" aria-hidden="true"></span></span>
+            <h3>Сопровождение</h3>
+            <p class="advantage-card__text">Понятное взаимодействие с заказчиком на всех этапах выполнения кадастровых работ.</p>
+          </article>
+          <article class="card advantage-card">
+            <span class="icon-tile"><span class="icon icon--advantage-technology" aria-hidden="true"></span></span>
+            <h3>Технологии</h3>
+            <p class="advantage-card__text">Использование современных цифровых инструментов для обработки данных и подготовки документов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section landing-services" id="services" aria-labelledby="services-title">
+      <div class="container stack stack--loose">
+        <header class="section__header">
+          <h2 id="services-title">Кадастровые услуги</h2>
+          <p class="section__intro">Три направления кадастровых работ.</p>
+        </header>
+
+        <div class="grid grid--services">
+          <article class="card service-card" id="service-land-survey" data-service-id="land-survey" data-selected="false" aria-labelledby="service-land-survey-title">
+            <span class="badge badge--selected service-card__selected"><span class="icon icon--status-success" aria-hidden="true"></span>Выбрано</span>
+            <div class="service-card__media">
+              <img src="assets/images/service-land-survey.svg" width="640" height="480" decoding="async" alt="Иллюстрация услуги «Межевые планы»: границы участка, поворотные точки и геодезический прибор">
+            </div>
+            <h3 class="service-card__title" id="service-land-survey-title">Межевые планы</h3>
+            <p class="service-card__description">Установление и уточнение границ земельных участков, образование новых участков и исправление реестровых ошибок.</p>
+            <p class="price service-card__price" data-service-price="land-survey" data-price-state="missing">Начальная стоимость временно недоступна.</p>
+            <div class="service-card__actions">
+              <button class="btn btn--secondary" type="button" data-service-action="details" aria-label="Подробнее об услуге «Межевые планы»" aria-controls="service-details" aria-expanded="false" aria-describedby="services-details-note" disabled>Подробнее</button>
+              <button class="btn btn--primary" type="button" data-service-action="order" aria-label="Заказать услугу «Межевые планы»" aria-describedby="services-price-note" disabled>Заказать</button>
+            </div>
+          </article>
+
+          <article class="card service-card" id="service-technical-plan" data-service-id="technical-plan" data-selected="false" aria-labelledby="service-technical-plan-title">
+            <span class="badge badge--selected service-card__selected"><span class="icon icon--status-success" aria-hidden="true"></span>Выбрано</span>
+            <div class="service-card__media">
+              <img src="assets/images/service-technical-plan.svg" width="640" height="480" decoding="async" alt="Иллюстрация услуги «Технические планы»: здание в разрезе и поэтажный план">
+            </div>
+            <h3 class="service-card__title" id="service-technical-plan-title">Технические планы</h3>
+            <p class="service-card__description">Подготовка документов для кадастрового учёта зданий, сооружений, помещений и внесения изменений в сведения о недвижимости.</p>
+            <p class="price service-card__price" data-service-price="technical-plan" data-price-state="missing">Начальная стоимость временно недоступна.</p>
+            <div class="service-card__actions">
+              <button class="btn btn--secondary" type="button" data-service-action="details" aria-label="Подробнее об услуге «Технические планы»" aria-controls="service-details" aria-expanded="false" aria-describedby="services-details-note" disabled>Подробнее</button>
+              <button class="btn btn--primary" type="button" data-service-action="order" aria-label="Заказать услугу «Технические планы»" aria-describedby="services-price-note" disabled>Заказать</button>
+            </div>
+          </article>
+
+          <article class="card service-card" id="service-inspection" data-service-id="inspection" data-selected="false" aria-labelledby="service-inspection-title">
+            <span class="badge badge--selected service-card__selected"><span class="icon icon--status-success" aria-hidden="true"></span>Выбрано</span>
+            <div class="service-card__media">
+              <img src="assets/images/service-inspection.svg" width="640" height="480" decoding="async" alt="Иллюстрация услуги «Акт обследования»: контур объекта, фундамент и измерительные инструменты">
+            </div>
+            <h3 class="service-card__title" id="service-inspection-title">Акты обследования</h3>
+            <p class="service-card__description">Подтверждение прекращения существования объектов недвижимости для их снятия с государственного кадастрового учёта.</p>
+            <p class="price service-card__price" data-service-price="inspection" data-price-state="missing">Начальная стоимость временно недоступна.</p>
+            <div class="service-card__actions">
+              <button class="btn btn--secondary" type="button" data-service-action="details" aria-label="Подробнее об услуге «Акт обследования»" aria-controls="service-details" aria-expanded="false" aria-describedby="services-details-note" disabled>Подробнее</button>
+              <button class="btn btn--primary" type="button" data-service-action="order" aria-label="Заказать услугу «Акт обследования»" aria-describedby="services-price-note" disabled>Заказать</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="notice notice--info landing-services__notice">
+          <span class="icon icon--status-info" aria-hidden="true"></span>
+          <div class="notice__content">
+            <p class="notice__body" id="services-price-note">Начальная стоимость каждой услуги указана в карточке. При выборе услуги она вместе с названием переносится в форму заявки.</p>
+            <p class="notice__body" id="services-details-note">Подробные сведения можно открыть для каждой услуги отдельно от её выбора в форме заявки.</p>
+          </div>
+        </div>
+
+        <section class="service-panel landing-services__panel" id="service-details" aria-labelledby="service-details-title" hidden>
+          <div class="service-panel__header">
+            <div class="stack stack--tight">
+              <p class="eyebrow">Подробные сведения</p>
+              <h3 class="service-panel__title" id="service-details-title" tabindex="-1">Подробнее об услуге</h3>
+              <p class="service-panel__price-line">
+                <span class="service-panel__price-label">Начальная стоимость</span>
+                <span class="price service-panel__price" id="service-details-price" data-panel-price data-price-state="missing">Начальная стоимость временно недоступна.</span>
+              </p>
+            </div>
+            <button class="btn btn--icon btn--round" id="service-details-close" type="button" data-service-action="close-details" aria-label="Закрыть подробную информацию" disabled>
+              <span class="icon icon--ui-close" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="service-panel__sections" data-service-details="land-survey" role="group" aria-label="Межевые планы" hidden>
+              <div class="service-panel__section service-panel__section--wide" data-service-field="purpose">
+                <p class="service-panel__section-title">Назначение</p>
+                <p class="text-secondary">Подготовка сведений о границах, площади и других характеристиках земельного участка для государственного кадастрового учёта и внесения изменений в ЕГРН.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="work-types">
+                <p class="service-panel__section-title">Виды кадастровых работ</p>
+              <ul class="service-panel__list">
+                <li>Уточнение местоположения границ и площади земельного участка.</li>
+                <li>Образование земельных участков.</li>
+                <li>Раздел и объединение земельных участков.</li>
+                <li>Перераспределение земельных участков.</li>
+                <li>Выдел земельных участков.</li>
+                <li>Образование частей земельных участков.</li>
+                <li>Исправление реестровых ошибок в сведениях о границах.</li>
+              </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="cases">
+                <p class="service-panel__section-title">Случаи применения</p>
+              <ul class="service-panel__list">
+                <li>Границы участка не установлены или требуют уточнения.</li>
+                <li>Необходимо разделить участок или объединить несколько участков.</li>
+                <li>Планируется перераспределение земельных участков.</li>
+                <li>Обнаружено несоответствие сведений ЕГРН о границах участка.</li>
+                <li>Требуется образование нового земельного участка.</li>
+              </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="documents">
+                <p class="service-panel__section-title">Необходимые документы</p>
+                <p class="text-secondary">В зависимости от задачи могут потребоваться:</p>
+                <ul class="service-panel__list">
+                  <li>Документы, подтверждающие права на земельный участок.</li>
+                  <li>Имеющиеся сведения ЕГРН.</li>
+                  <li>Ранее подготовленные землеустроительные и межевые документы.</li>
+                  <li>Документы, являющиеся основанием для образования участка.</li>
+                  <li>Документы, подтверждающие полномочия представителя.</li>
+                </ul>
+                <p class="text-secondary">Окончательный перечень определяется после анализа исходных данных.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="procedure">
+                <p class="service-panel__section-title">Порядок выполнения работ</p>
+              <ol class="service-panel__list">
+                <li>Уточнение задачи и анализ документов.</li>
+                <li>Согласование объёма, стоимости и сроков работ.</li>
+                <li>Проведение геодезических измерений при необходимости.</li>
+                <li>Обработка результатов измерений.</li>
+                <li>Согласование границ в предусмотренных законодательством случаях.</li>
+                <li>Подготовка межевого плана и передача заказчику.</li>
+              </ol>
+              </div>
+              <div class="service-panel__section" data-service-field="terms">
+                <p class="service-panel__section-title">Сроки</p>
+                <p class="text-secondary">Срок выполнения работ зависит от вида межевания, характеристик участка, полноты исходных документов и необходимости согласования границ. Конкретный срок определяется до начала работ.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="result">
+                <p class="service-panel__section-title">Ожидаемый результат</p>
+                <p class="text-secondary">Межевой план в электронном виде, подписанный усиленной квалифицированной электронной подписью кадастрового инженера.</p>
+              </div>
+              <div class="service-panel__section service-panel__section--wide" data-service-field="faq">
+                <p class="service-panel__section-title">Вопросы и ответы</p>
+                <dl class="service-panel__faq-list">
+                  <div class="service-panel__faq-item">
+                    <dt class="service-panel__faq-question">Нужно ли согласовывать границы с соседями?</dt>
+                    <dd class="service-panel__faq-answer">Согласование проводится в случаях, предусмотренных законодательством. Необходимость согласования определяется кадастровым инженером после изучения документов.</dd>
+                  </div>
+                  <div class="service-panel__faq-item">
+                    <dt class="service-panel__faq-question">Можно ли разделить земельный участок на несколько участков?</dt>
+                    <dd class="service-panel__faq-answer">Возможность раздела определяется с учётом характеристик исходного участка, требований к образуемым участкам и действующих ограничений.</dd>
+                  </div>
+                </dl>
+              </div>
+          </div>
+          <div class="service-panel__sections" data-service-details="technical-plan" role="group" aria-label="Технические планы" hidden>
+              <div class="service-panel__section service-panel__section--wide" data-service-field="purpose">
+                <p class="service-panel__section-title">Назначение</p>
+                <p class="text-secondary">Подготовка сведений о местоположении и характеристиках объекта недвижимости для государственного кадастрового учёта или внесения изменений в ЕГРН.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="work-types">
+                <p class="service-panel__section-title">Виды кадастровых работ</p>
+              <ul class="service-panel__list">
+                <li>Подготовка технических планов зданий.</li>
+                <li>Подготовка технических планов сооружений.</li>
+                <li>Подготовка технических планов помещений.</li>
+                <li>Подготовка технических планов машино-мест.</li>
+                <li>Подготовка технических планов объектов незавершённого строительства.</li>
+                <li>Учёт изменений характеристик объектов недвижимости.</li>
+                <li>Образование частей объектов недвижимости.</li>
+                <li>Исправление реестровых ошибок в характеристиках объектов.</li>
+              </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="cases">
+                <p class="service-panel__section-title">Случаи применения</p>
+              <ul class="service-panel__list">
+                <li>Построен жилой, садовый дом или другой объект недвижимости.</li>
+                <li>Проведена реконструкция здания.</li>
+                <li>Изменились площадь или другие характеристики объекта.</li>
+                <li>Необходимо поставить помещение на кадастровый учёт.</li>
+                <li>Обнаружены ошибки в сведениях ЕГРН.</li>
+              </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="documents">
+                <p class="service-panel__section-title">Необходимые документы</p>
+                <p class="text-secondary">В зависимости от вида объекта могут потребоваться:</p>
+                <ul class="service-panel__list">
+                  <li>Правоустанавливающие документы.</li>
+                  <li>Имеющиеся сведения ЕГРН.</li>
+                  <li>Проектная документация.</li>
+                  <li>Разрешительная или уведомительная документация.</li>
+                  <li>Ранее подготовленные технические документы.</li>
+                  <li>Документы, подтверждающие полномочия представителя.</li>
+                </ul>
+                <p class="text-secondary">Состав документов определяется индивидуально с учётом вида объекта и основания проведения кадастровых работ.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="procedure">
+                <p class="service-panel__section-title">Порядок выполнения работ</p>
+              <ol class="service-panel__list">
+                <li>Уточнение задачи и анализ исходной документации.</li>
+                <li>Согласование объёма, стоимости и сроков работ.</li>
+                <li>Обследование объекта и выполнение необходимых измерений.</li>
+                <li>Обработка результатов и подготовка графических материалов.</li>
+                <li>Формирование технического плана.</li>
+                <li>Передача результата заказчику.</li>
+              </ol>
+              </div>
+              <div class="service-panel__section" data-service-field="terms">
+                <p class="service-panel__section-title">Сроки</p>
+                <p class="text-secondary">Срок выполнения работ зависит от вида и площади объекта, его особенностей и наличия необходимой документации. Конкретный срок определяется после анализа исходных данных.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="result">
+                <p class="service-panel__section-title">Ожидаемый результат</p>
+                <p class="text-secondary">Технический план в электронном виде, подписанный усиленной квалифицированной электронной подписью кадастрового инженера.</p>
+              </div>
+              <div class="service-panel__section service-panel__section--wide" data-service-field="faq">
+                <p class="service-panel__section-title">Вопросы и ответы</p>
+                <dl class="service-panel__faq-list">
+                  <div class="service-panel__faq-item">
+                    <dt class="service-panel__faq-question">Чем технический план отличается от технического паспорта?</dt>
+                    <dd class="service-panel__faq-answer">Технический план подготавливается для кадастрового учёта недвижимости. Технический паспорт содержит технические характеристики объекта и может использоваться в качестве исходного документа в предусмотренных случаях.</dd>
+                  </div>
+                  <div class="service-panel__faq-item">
+                    <dt class="service-panel__faq-question">Нужен ли новый технический план после реконструкции дома?</dt>
+                    <dd class="service-panel__faq-answer">Если реконструкция привела к изменению характеристик недвижимости, подлежащих внесению в ЕГРН, необходимо подготовить документы для учёта соответствующих изменений.</dd>
+                  </div>
+                </dl>
+              </div>
+          </div>
+          <div class="service-panel__sections" data-service-details="inspection" role="group" aria-label="Акты обследования" hidden>
+              <div class="service-panel__section service-panel__section--wide" data-service-field="purpose">
+                <p class="service-panel__section-title">Назначение</p>
+                <p class="text-secondary">Документальное подтверждение прекращения существования объекта недвижимости в результате его гибели или уничтожения.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="work-types">
+                <p class="service-panel__section-title">Виды кадастровых работ</p>
+              <ul class="service-panel__list">
+                <li>Подготовка актов обследования зданий.</li>
+                <li>Подготовка актов обследования сооружений.</li>
+                <li>Подготовка актов обследования объектов незавершённого строительства.</li>
+                <li>Подготовка актов обследования помещений и машино-мест в предусмотренных законодательством случаях.</li>
+              </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="cases">
+                <p class="service-panel__section-title">Случаи применения</p>
+              <ul class="service-panel__list">
+                <li>Объект недвижимости полностью снесён.</li>
+                <li>Здание или сооружение уничтожено пожаром либо в результате иных обстоятельств.</li>
+                <li>Объект незавершённого строительства прекратил существование.</li>
+                <li>Необходимо снять прекративший существование объект с кадастрового учёта.</li>
+              </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="documents">
+                <p class="service-panel__section-title">Необходимые документы</p>
+                <p class="text-secondary">В зависимости от обстоятельств могут потребоваться:</p>
+                <ul class="service-panel__list">
+                  <li>Документы, подтверждающие права на объект.</li>
+                  <li>Имеющиеся сведения ЕГРН.</li>
+                  <li>Документы и материалы, подтверждающие прекращение существования объекта.</li>
+                  <li>Документы, подтверждающие полномочия представителя.</li>
+                </ul>
+              </div>
+              <div class="service-panel__section" data-service-field="procedure">
+                <p class="service-panel__section-title">Порядок выполнения работ</p>
+              <ol class="service-panel__list">
+                <li>Уточнение задачи и анализ документов.</li>
+                <li>Согласование стоимости и сроков работ.</li>
+                <li>Осмотр кадастровым инженером места нахождения объекта недвижимости.</li>
+                <li>Подтверждение прекращения существования объекта при наличии оснований.</li>
+                <li>Подготовка акта обследования.</li>
+                <li>Передача результата заказчику.</li>
+              </ol>
+              </div>
+              <div class="service-panel__section" data-service-field="terms">
+                <p class="service-panel__section-title">Сроки</p>
+                <p class="text-secondary">Срок подготовки акта обследования определяется с учётом обстоятельств прекращения существования объекта и наличия необходимых документов.</p>
+              </div>
+              <div class="service-panel__section" data-service-field="result">
+                <p class="service-panel__section-title">Ожидаемый результат</p>
+                <p class="text-secondary">Акт обследования в электронном виде, подписанный усиленной квалифицированной электронной подписью кадастрового инженера, для проведения процедуры снятия объекта с кадастрового учёта.</p>
+              </div>
+              <div class="service-panel__section service-panel__section--wide" data-service-field="faq">
+                <p class="service-panel__section-title">Вопросы и ответы</p>
+                <dl class="service-panel__faq-list">
+                  <div class="service-panel__faq-item">
+                    <dt class="service-panel__faq-question">Дом снесён, но продолжает числиться в ЕГРН. Что делать?</dt>
+                    <dd class="service-panel__faq-answer">Необходимо подготовить акт обследования и выполнить предусмотренную законодательством процедуру снятия объекта с кадастрового учёта.</dd>
+                  </div>
+                  <div class="service-panel__faq-item">
+                    <dt class="service-panel__faq-question">Можно ли подготовить акт обследования без осмотра места нахождения объекта?</dt>
+                    <dd class="service-panel__faq-answer">Нет. Подготовка акта обследования предусматривает осмотр кадастровым инженером места нахождения объекта недвижимости.</dd>
+                  </div>
+                </dl>
+              </div>
+          </div>
+          <div class="service-panel__actions">
+            <p class="landing-services__panel-note" id="service-details-price-note">Окончательная стоимость кадастровых работ определяется после изучения исходных документов и согласования объёма работ.</p>
+            <button class="btn btn--primary" id="service-details-order" type="button" data-service-action="order-details" aria-describedby="service-details-price-note" disabled>Заказать</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section section--subtle landing-specialist" id="specialist" aria-labelledby="specialist-title">
+      <div class="container specialist-layout">
+        <figure class="landing-specialist__figure">
+          <div class="media-frame media-frame--portrait landing-specialist__frame">
+            <img src="assets/images/specialist-placeholder.svg" width="640" height="800" decoding="async" alt="">
+          </div>
+          <figcaption class="media-caption landing-specialist__caption"><span class="icon icon--status-info" aria-hidden="true"></span><span>Фотография специалиста пока не предоставлена</span></figcaption>
+        </figure>
+        <div class="stack stack--loose landing-specialist__intro">
+          <h2 id="specialist-title">О кадастровом инженере</h2>
+          <div class="landing-specialist__profile">
+            <h3 class="landing-specialist__name" data-specialist-field="name">Имя специалиста не указано</h3>
+            <p class="landing-specialist__specialization" data-specialist-field="specialization">Профессиональная специализация не указана</p>
+            <p class="lead landing-specialist__description" data-specialist-field="description">Краткое описание деятельности специалиста появится после подтверждения.</p>
+          </div>
+          <p class="text-secondary landing-specialist__note">Заполнитель не является фотографией человека. Вымышленные сведения о квалификации, стаже и документах не используются.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section landing-trust" id="trust" aria-labelledby="trust-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="trust-title">Квалификация и доверие</h2>
+          <p class="section__intro">Сведения о квалификации и членстве публикуются только после подтверждения.</p>
+        </header>
+        <div class="grid grid--trust">
+          <article class="card trust-card">
+            <span class="icon-tile"><span class="icon icon--trust-sro" aria-hidden="true"></span></span>
+            <div class="landing-trust__body">
+              <h3>Членство в СРО</h3>
+              <p class="trust-card__text">Сведения о членстве в саморегулируемой организации пока не предоставлены.</p>
+              <p class="landing-trust__pending" data-trust-status-slot="sro"><span class="icon icon--status-info" aria-hidden="true"></span><span>Наименование СРО и сведения о членстве появятся после подтверждения.</span></p>
+            </div>
+          </article>
+          <article class="card trust-card">
+            <span class="icon-tile"><span class="icon icon--trust-registry" aria-hidden="true"></span></span>
+            <div class="landing-trust__body">
+              <h3>Государственный реестр кадастровых инженеров</h3>
+              <p class="trust-card__text">Ссылка на официальный реестр появится после подтверждения регистрационных сведений специалиста.</p>
+              <p class="landing-trust__pending" data-trust-link-slot="registry"><span class="icon icon--status-info" aria-hidden="true"></span><span>Ссылка на запись пока не предоставлена.</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--subtle landing-process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="process-title">Этапы выполнения работ</h2>
+        </header>
+        <ol class="grid grid--advantages landing-process__steps" role="list">
+          <li class="landing-process__step">
+            <span class="icon-tile landing-process__number" aria-hidden="true"><span class="price numeric">01</span></span>
+            <div class="landing-process__body">
+              <h3>Уточнение задачи</h3>
+              <p class="text-secondary">Определяем необходимую услугу, особенности объекта и ожидаемый результат.</p>
+            </div>
+          </li>
+          <li class="landing-process__step">
+            <span class="icon-tile landing-process__number" aria-hidden="true"><span class="price numeric">02</span></span>
+            <div class="landing-process__body">
+              <h3>Согласование условий</h3>
+              <p class="text-secondary">Изучаем исходные документы, определяем объём работ, стоимость и сроки.</p>
+            </div>
+          </li>
+          <li class="landing-process__step">
+            <span class="icon-tile landing-process__number" aria-hidden="true"><span class="price numeric">03</span></span>
+            <div class="landing-process__body">
+              <h3>Выполнение работ</h3>
+              <p class="text-secondary">Проводим необходимые измерения и обследования, обрабатываем данные и подготавливаем документацию.</p>
+            </div>
+          </li>
+          <li class="landing-process__step">
+            <span class="icon-tile landing-process__number" aria-hidden="true"><span class="price numeric">04</span></span>
+            <div class="landing-process__body">
+              <h3>Передача результата</h3>
+              <p class="text-secondary">Передаём готовые документы и разъясняем дальнейший порядок действий.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section landing-faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="faq-title">Часто задаваемые вопросы</h2>
+        </header>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Какие документы необходимы для кадастровых работ?</span>
+              <span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Перечень документов зависит от выбранной услуги и особенностей объекта недвижимости. Как правило, используются документы на объект, имеющиеся сведения ЕГРН и другие исходные материалы. Точный перечень определяется после уточнения задачи.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Сколько стоят кадастровые работы?</span>
+              <span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Начальная стоимость каждой услуги указана в соответствующей карточке. Окончательная стоимость определяется после изучения исходных документов и согласования объёма работ.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Сколько времени занимают кадастровые работы?</span>
+              <span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Сроки зависят от вида работ, характеристик объекта недвижимости, полноты исходных документов и необходимости проведения измерений или согласований. Конкретный срок определяется до начала работ.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Что я получу по результатам кадастровых работ?</span>
+              <span class="icon icon--ui-chevron-down faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>В зависимости от выбранной услуги вы получите межевой план, технический план или акт обследования в электронном виде, подписанный усиленной квалифицированной электронной подписью кадастрового инженера.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--subtle landing-request" id="request" aria-labelledby="request-title">
+      <div class="container">
+        <form class="request-form landing-request__form" id="request-form" novalidate autocomplete="off" aria-labelledby="request-title">
+          <div class="section__header">
+            <h2 id="request-title">Форма заявки</h2>
+            <p class="section__intro">Опишите задачу и выберите услугу. Черновик создаётся локально и не отправляется.</p>
+          </div>
+
+          <noscript>
+            <p class="notice notice--info">Для отображения начальной стоимости услуг в карточках и формирования черновика заявки необходимо включить JavaScript.</p>
+          </noscript>
+
+          <div class="notice notice--error form-grid__full" id="request-errors" role="alert" tabindex="-1" hidden>
+            <span class="icon icon--status-error" aria-hidden="true"></span>
+            <div class="notice__content">
+              <p class="notice__title">Проверьте заполнение формы</p>
+              <p class="notice__body">Исправьте отмеченные поля и попробуйте снова.</p>
+              <ul id="request-errors-list"></ul>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field form-grid__full">
+              <label class="field__label" for="request-service">Услуга (обязательно)</label>
+              <select class="field__control" id="request-service" name="service" required aria-describedby="request-service-hint request-service-error" aria-errormessage="request-service-error">
+                <option value="" selected>Не выбрано</option>
+                <option value="land-survey">Межевые планы</option>
+                <option value="technical-plan">Технические планы</option>
+                <option value="inspection">Акты обследования</option>
+              </select>
+              <p class="field__hint" id="request-service-hint">Сначала выберите услугу. Можно выбрать одну из трёх услуг.</p>
+              <p class="field__error" id="request-service-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span></span></p>
+            </div>
+
+            <div class="cost-summary form-grid__full">
+              <span class="cost-summary__label" id="request-cost-label">Стоимость услуги</span>
+              <output class="cost-summary__value" id="request-cost" data-price-state="missing" aria-labelledby="request-cost-label" aria-describedby="request-cost-note">Выберите услугу, чтобы увидеть начальную стоимость.</output>
+              <p class="landing-request__cost-note" id="request-cost-note"><span class="icon icon--status-info" aria-hidden="true"></span><span>Окончательная стоимость кадастровых работ определяется после изучения исходных документов и согласования объёма работ.</span></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="request-name">Имя заказчика (обязательно)</label>
+              <input class="field__control" id="request-name" name="name" type="text" required autocomplete="off" aria-describedby="request-name-error" aria-errormessage="request-name-error">
+              <p class="field__error" id="request-name-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span></span></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="request-phone">Телефон (обязательно)</label>
+              <input class="field__control" id="request-phone" name="phone" type="tel" inputmode="tel" required autocomplete="off" aria-describedby="request-phone-hint request-phone-error" aria-errormessage="request-phone-error">
+              <p class="field__hint" id="request-phone-hint">Форматы: +7 и 10 цифр, 8 и 10 цифр или 10 цифр. Проверяется только формат номера.</p>
+              <p class="field__error" id="request-phone-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span></span></p>
+            </div>
+
+            <div class="field form-grid__full">
+              <label class="field__label" for="request-email">Электронная почта <span class="field__optional">(необязательно)</span></label>
+              <input class="field__control" id="request-email" name="email" type="email" autocomplete="off" aria-describedby="request-email-error" aria-errormessage="request-email-error">
+              <p class="field__error" id="request-email-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span></span></p>
+            </div>
+
+            <div class="field form-grid__full">
+              <label class="field__label" for="request-property">Адрес или кадастровый номер объекта недвижимости <span class="field__optional">(необязательно)</span></label>
+              <input class="field__control" id="request-property" name="property" type="text" autocomplete="off" aria-describedby="request-property-error" aria-errormessage="request-property-error">
+              <p class="field__error" id="request-property-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span></span></p>
+            </div>
+
+            <div class="field form-grid__full">
+              <label class="field__label" for="request-comment">Комментарий <span class="field__optional">(необязательно)</span></label>
+              <textarea class="field__control" id="request-comment" name="comment" rows="4" aria-describedby="request-comment-error" aria-errormessage="request-comment-error"></textarea>
+              <p class="field__error" id="request-comment-error" hidden><span class="icon icon--status-error" aria-hidden="true"></span><span></span></p>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn--primary" id="request-draft-action" type="button" aria-describedby="request-action-note" disabled>Сформировать черновик</button>
+            <button class="btn btn--secondary" id="request-clear-action" type="button" disabled>Очистить форму</button>
+          </div>
+          <p class="field__hint landing-request__action-note" id="request-action-note"><span class="icon icon--status-info" aria-hidden="true"></span><span>Перед формированием проверяются имя, телефон, услуга и длина введённых значений. При ошибках черновик не создаётся.</span></p>
+
+          <section class="draft-card" id="request-draft" aria-labelledby="request-draft-title" hidden>
+            <div class="draft-card__header">
+              <div class="stack stack--tight">
+                <h3 class="draft-card__title" id="request-draft-title" tabindex="-1">Черновик заявки на кадастровые работы</h3>
+                <span class="badge badge--warning">Не отправлено</span>
+              </div>
+              <div class="draft-card__actions">
+                <button class="btn btn--secondary" id="request-draft-copy" type="button" aria-describedby="request-draft-feedback" disabled><span class="icon icon--action-copy" aria-hidden="true"></span><span>Копировать</span></button>
+                <button class="btn btn--secondary" id="request-draft-download" type="button" disabled><span class="icon icon--action-download" aria-hidden="true"></span><span>Скачать TXT</span></button>
+              </div>
+            </div>
+            <pre class="draft-card__text" id="request-draft-text" tabindex="0" role="group" aria-labelledby="request-draft-title"></pre>
+            <div class="notice notice--info landing-request__draft-feedback" id="request-draft-feedback" hidden>
+              <span class="icon icon--status-info" id="request-draft-feedback-icon" aria-hidden="true"></span>
+              <p class="notice__body" id="request-draft-feedback-text"></p>
+            </div>
+          </section>
+        </form>
+      </div>
+    </section>
+
+    <section class="section landing-contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="contacts-title">Контакты</h2>
+          <p class="section__intro">Способы связи и регион оказания услуг будут опубликованы после подтверждения.</p>
+        </header>
+        <div class="grid grid--contacts">
+          <article class="card contact-card">
+            <span class="icon-tile"><span class="icon icon--contact-phone" aria-hidden="true"></span></span>
+            <h3>Телефон</h3>
+            <p class="contact-card__text">Номер телефона пока не указан.</p>
+          </article>
+          <article class="card contact-card">
+            <span class="icon-tile"><span class="icon icon--contact-email" aria-hidden="true"></span></span>
+            <h3>Электронная почта</h3>
+            <p class="contact-card__text">Адрес электронной почты пока не указан.</p>
+          </article>
+          <article class="card contact-card">
+            <span class="icon-tile"><span class="icon icon--contact-region" aria-hidden="true"></span></span>
+            <h3>Регион оказания услуг</h3>
+            <p class="contact-card__text">География работы пока не указана.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer landing-footer">
+    <div class="container section stack stack--loose landing-footer__inner">
+      <h2 class="visually-hidden">Нейрокадастр</h2>
+      <div class="grid grid--footer">
+        <div class="stack stack--tight landing-footer__brand">
+          <img class="landing-footer__logo" src="assets/logo/LC-02-color-light.svg" width="240" height="40" decoding="async" alt="Нейрокадастр">
+          <p class="lead landing-footer__slogan">Интеллект на службе кадастра</p>
+          <p class="text-secondary landing-footer__description">Кадастровые услуги для вашей земли и недвижимости.</p>
+        </div>
+        <nav class="stack stack--tight landing-footer__nav" aria-labelledby="footer-nav-title">
+          <h3 class="landing-footer__heading" id="footer-nav-title">Разделы</h3>
+          <ul class="site-nav__list landing-footer__list">
+            <li><a class="site-nav__link" href="#services">Услуги</a></li>
+            <li><a class="site-nav__link" href="#specialist">О специалисте</a></li>
+            <li><a class="site-nav__link" href="#process">Этапы</a></li>
+            <li><a class="site-nav__link" href="#faq">Вопросы</a></li>
+            <li><a class="site-nav__link" href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <nav class="stack stack--tight landing-footer__nav" aria-labelledby="footer-services-title">
+          <h3 class="landing-footer__heading" id="footer-services-title">Услуги</h3>
+          <ul class="site-nav__list landing-footer__list">
+            <li><a class="site-nav__link" href="#service-land-survey">Межевые планы</a></li>
+            <li><a class="site-nav__link" href="#service-technical-plan">Технические планы</a></li>
+            <li><a class="site-nav__link" href="#service-inspection">Акты обследования</a></li>
+          </ul>
+        </nav>
+        <div class="stack stack--tight landing-footer__contact-block">
+          <h3 class="landing-footer__heading">Контакты</h3>
+          <dl class="landing-footer__contacts">
+            <div class="landing-footer__contact"><dt>Телефон</dt><dd>уточняется</dd></div>
+            <div class="landing-footer__contact"><dt>Электронная почта</dt><dd>уточняется</dd></div>
+            <div class="landing-footer__contact"><dt>Регион оказания услуг</dt><dd>уточняется</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="text-caption landing-footer__bottom">© 2026 Нейрокадастр. Черновик заявки не отправляется кадастровому инженеру.</p>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#top" aria-label="Наверх" hidden>
+    <span class="icon icon--action-to-top" aria-hidden="true"></span>
+  </a>
+
+  <div class="visually-hidden" id="landing-live-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/services.js" defer></script>
+  <script src="js/request.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

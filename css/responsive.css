@@ -12,6 +12,10 @@
   .site-header__logo {
     inline-size: 200px;
   }
+
+  .landing-services .service-panel__actions .btn {
+    inline-size: auto;
+  }
 }
 
 @media (min-width: 768px) {
@@ -38,6 +42,14 @@
   .form-actions .btn {
     inline-size: auto;
   }
+
+  .landing-services .service-panel {
+    padding: var(--space-8);
+  }
+
+  .landing-services .service-panel__sections {
+    gap: var(--space-5);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -52,6 +64,10 @@
   .hero-layout {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     align-items: center;
+  }
+
+  .landing-hero__actions .btn {
+    flex: 0 0 auto;
   }
 
   .specialist-layout {
@@ -100,6 +116,17 @@
   }
 }
 
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-header--landing .site-nav__list {
+    column-gap: var(--space-2);
+  }
+
+  .landing-services .service-card__price[data-price-state="missing"] {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-h3);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -113,5 +140,107 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     transition-delay: 0ms !important;
+  }
+}
+
+/* Коммерческий лендинг: адаптация преимуществ, специалиста, доверия и этапов. */
+@media (min-width: 768px) {
+  .landing-trust .trust-card h3 {
+    min-block-size: 2.5em;
+  }
+
+  .landing-specialist .landing-specialist__intro {
+    padding: var(--space-8);
+  }
+
+  .landing-process__steps {
+    --landing-process-padding: var(--space-8);
+  }
+
+  .landing-process__step {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .landing-process__step:not(:last-child)::after {
+    inset-block-start: calc(var(--landing-process-center) - 1px);
+    inset-block-end: auto;
+    inset-inline-start: var(--landing-process-center);
+    inset-inline-end: calc(-1 * var(--space-6) - var(--landing-process-center));
+    inline-size: auto;
+    block-size: 2px;
+    background-image: linear-gradient(90deg, var(--color-brand-blue) 0%, var(--color-brand-green) 100%);
+  }
+
+  .landing-process__step:nth-child(even)::after {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .landing-specialist__figure {
+    max-inline-size: none;
+    margin-inline: 0;
+  }
+
+  .landing-trust .trust-card {
+    padding: var(--space-8);
+  }
+
+  .landing-process__steps {
+    --landing-process-center: calc(var(--space-6) + var(--space-3));
+  }
+
+  .landing-process__step:nth-child(even):not(:last-child)::after {
+    display: block;
+  }
+}
+
+@media (max-width: 1023px) {
+  .landing-process__number .price {
+    font-size: min(var(--font-size-price), calc(var(--space-10) + var(--space-1)));
+  }
+}
+
+/* Коммерческий лендинг: адаптация FAQ, формы заявки, контактов и подвала. */
+@media (min-width: 768px) {
+  .landing-faq .faq__question {
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .landing-faq .faq__answer {
+    padding: 0 var(--space-6) var(--space-6);
+  }
+
+  .landing-request .request-form {
+    padding: var(--space-8);
+  }
+
+  .landing-request .cost-summary {
+    padding: var(--space-5);
+  }
+
+  .landing-footer .landing-footer__inner {
+    padding-block: var(--space-12);
+  }
+}
+
+@media (max-width: 359px) {
+  .landing-request .cost-summary {
+    padding-inline: var(--space-3);
+  }
+
+  .landing-request .form-actions .btn {
+    font-size: min(var(--font-size-button), var(--space-6));
+  }
+
+  .landing-request .landing-request__cost-note {
+    display: block;
+  }
+
+  .landing-request__cost-note .icon {
+    display: block;
+    margin-block-end: var(--space-2);
   }
 }
