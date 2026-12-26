@@ -1457,6 +1457,22 @@ details.faq__item > summary.faq__question::-webkit-details-marker {
   margin-block-start: var(--space-4);
 }
 
+/* №6.2: подтверждённые коммерческие данные в существующих компонентах. */
+.landing-specialist__experience {
+  margin-block: 0;
+}
+
+.landing-trust__profile-link {
+  align-self: flex-start;
+}
+
+.landing-footer__contact-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--control-height);
+  overflow-wrap: anywhere;
+}
+
 .landing-contacts .contact-card {
   position: relative;
   overflow: hidden;
