@@ -138,3 +138,14 @@
 - Рекомендуемый следующий шаг.
 
 Не переходи к следующей итерации самостоятельно.
+
+## 15. Практические пути и команды
+
+Актуализировано для финальной версии1.0 / итерации7.2; продукт не изменяется.
+
+- Запуск: открыть [index.html](index.html) двойным щелчком в Edge/Яндекс Браузере/Firefox (`file://`); сервер, сборка, `npm install` и переменные окружения не требуются. UI Kit — [ui-kit.html](ui-kit.html) отдельно.
+- Исходники: `js/config.js` (data-only настройки/цены), `js/ui.js`, `js/validation.js`, `js/services.js`, `js/request.js`, `js/app.js`; разметка `index.html`, стили `css/*.css`; ресурсы `assets/`; документация `docs/`, `tests/`, [README.md](README.md), [PROJECT_BRIEF.md](PROJECT_BRIEF.md), [TECHNICAL_SPEC.md](TECHNICAL_SPEC.md), [ACCEPTANCE.md](ACCEPTANCE.md), [DEMO.md](DEMO.md).
+- Синтетический демонстрационный сценарий — [DEMO.md](DEMO.md): `Демо Заказчик`, `8 (900) 000-00-00`, `demo@example.test`, `77:01:0000001:1`; только вымышленные данные.
+- Диагностика без изменения файлов: в PowerShell из корня проекта `Get-ChildItem .\js\*.js | ForEach-Object { node --check $_.FullName }` (нужен локальный Node только для диагностики, не для запуска сайта); `git status --short --branch`, `git log --oneline --decorate -6`, `git diff --check`. Автотестовых npm‑команд в проекте нет; полные QA‑наборы и логи находятся вне репозитория и описаны в [tests/TEST_CASES.md](tests/TEST_CASES.md).
+- Git: до финальной фиксации7.2 — `077933f3a31c54f725d775f4ac87c9cf20397021`,5 принятых коммитов. Пользователь7.2 разрешил ровно один финальный локальный коммит «chore: завершить учебный проект Нейрокадастр Web 1.0» и публикацию ветки main в согласованном ShaykovSergei/neurokadastr-web (Public). Любые новые коммиты/теги/силы/Pages без отдельного разрешения запрещены; в7.1 Git‑запись не выполнялась, фактические итоги7.2 — внешний отчёт.
+- Пользователь7.2 подтвердил U‑05 права для публичного GitHub‑репозитория (All Rights Reserved; сторонние OFL сохраняются), U‑08 `ShaykovSergei/neurokadastr-web` Public main и U‑09 All Rights Reserved. Публикация исходников разрешена после аудита истории и финального коммита; GitHub Pages/хостинг сайта не подключаются. Оригинальные брендбук/Logotip/шаблоны не публикуются. Финальный комплект — внешняя `нейрокадастр-submission-final`; факт публикации/SHA — внешний отчёт7.2.
